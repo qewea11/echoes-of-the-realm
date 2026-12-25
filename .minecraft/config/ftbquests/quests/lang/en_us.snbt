@@ -1,0 +1,661 @@
+{
+	chapter.240C83326A2C1931.chapter_subtitle: ["Кинетика, пар, поезда и складская логистика 6.0"]
+	chapter.240C83326A2C1931.title: "§eИнженерия Create 6.0"
+	chapter.341C7C7B5C467458.chapter_subtitle: ["Иссушитель, Mowzie's Mobs и все 8 титанов Cataclysm"]
+	chapter.341C7C7B5C467458.title: "§cАрена Титанов: Боссы"
+	chapter.355622652631CB20.chapter_subtitle: ["Мировые уровни, зачарования, самоцветы и броня Хранителя"]
+	chapter.355622652631CB20.title: "§5Снаряжение и Apotheosis"
+	chapter.421FB64890CC7E53.chapter_subtitle: ["Созвездие End Remastered, Incendium, Otherside и Nullscape"]
+	chapter.421FB64890CC7E53.title: "§b12 Очей и Измерения"
+	chapter.42FE749F675E1667.chapter_subtitle: ["Инструменты, рюкзаки, склады, спальники и телепорты"]
+	chapter.42FE749F675E1667.title: "§aНачало пути и Выживание"
+	chapter.586C78AF9B9A9D9E.chapter_subtitle: ["Гид по Echoes of the Realm, клавиши, кооп и Батя"]
+	chapter.586C78AF9B9A9D9E.title: "§6О сборке и управление"
+	chapter.596DB7E6AFCBE5CC.chapter_subtitle: ["Свитки, чернила, посохи, гримуары и Король Мёртвых"]
+	chapter.596DB7E6AFCBE5CC.title: "§dМагия Iron's Spells"
+	chapter.67A56E221F2589FE.chapter_subtitle: ["Farmer's Delight, декор, мебель, жители и Риббиты"]
+	chapter.67A56E221F2589FE.title: "§2Уют, Кухня и Живой Мир"
+	chapter_group.219CB5D009BEFE68.title: "§e⚙ Ремесло, Магия и Сила"
+	chapter_group.610B0494E1ADCA8A.title: "§c☠ Путь к Концу и Боссы"
+	chapter_group.7F78B60C8348DC02.title: "§6✦ Начало и Быт"
+	file.0000000000000001.title: "§6✦ Echoes of the Realm §7— Путеводитель"
+	quest.1044EECF0A6F380A.quest_desc: ["Страж Разрушенной Цитадели Края, управляющий гравитацией и рунами пустоты."]
+	quest.1044EECF0A6F380A.quest_subtitle: "§7Ruined Citadel (Край • Void Eye)"
+	quest.1044EECF0A6F380A.title: "§5Хранитель Края"
+	quest.10539D96F4FC9526.quest_desc: ["Бросьте ненужные самоцветы Apotheosis на землю и уроните на них §eНаковальню§r — вы получите §dGem Dust§r для огранки!"]
+	quest.10539D96F4FC9526.quest_subtitle: "§7Раздроби лишние камни"
+	quest.10539D96F4FC9526.title: "§dПыль самоцветов"
+	quest.10EA7851E8EF8708.quest_desc: ["Соберите шляпу и мантию §dБродячего мага§r (а позже — стихийную или Незеритовую броню мага), чтобы увеличить запас маны и силу заклинаний."]
+	quest.10EA7851E8EF8708.quest_subtitle: "§7Мана и регенерация"
+	quest.10EA7851E8EF8708.title: "§dОдеяние мага"
+	quest.11385B604E8D9C36.quest_desc: [
+		"§6Гаечный ключ§r поворачивает и мгновенно снимает механизмы (§bShift+ПКМ§r)."
+		"§bОчки инженера§r (надеваются в слот Curios!) показывают точный стресс (SU), скорость (RPM) и объём жидкостей!"
+	]
+	quest.11385B604E8D9C36.quest_subtitle: "§7Настройка и диагностика"
+	quest.11385B604E8D9C36.title: "§6Ключ и Очки инженера"
+	quest.126711F34A9F5E74.quest_desc: ["Найдите подземные §5Катакомбы§r (поможет Компас Исследователя) и сразите §cКороля Мёртвых§r, владыку древней некромантии!"]
+	quest.126711F34A9F5E74.quest_subtitle: "§7Босс Катакомб"
+	quest.126711F34A9F5E74.title: "§c☠ Король Мёртвых"
+	quest.12D4B19141A155EC.quest_desc: ["Разбирайте ненужное снаряжение с аффиксами на §eSalvaging Table§r, чтобы получать материалы редкости для перековки!"]
+	quest.12D4B19141A155EC.quest_subtitle: "§7Материалы редкости"
+	quest.12D4B19141A155EC.title: "§eСтол разбора"
+	quest.12FDEE9AC1E6B8C2.quest_desc: ["Пробудите древнего скелета-титана в Проклятой Пирамиде Ожерельем пустыни. Опасайтесь песчаных бурь!"]
+	quest.12FDEE9AC1E6B8C2.quest_subtitle: "§7Cursed Pyramid (Пустыня • Desert Eye)"
+	quest.12FDEE9AC1E6B8C2.title: "§eДревний Остаток"
+	quest.13601F7D67FCED16.quest_desc: [
+		"§5Apotheosis§r вводит систему §eМировых уровней (World Tiers)§r. Нажмите §bCtrl+T§r, чтобы открыть экран уровней!"
+		"Повышая уровень мира, вы усиливаете врагов, но открываете выпадение §5Эпических§r и §6Мифических§r предметов с аффиксами и мощных самоцветов."
+	]
+	quest.13601F7D67FCED16.quest_subtitle: "§7Haven → Frontier → Ascent → Summit → Pinnacle"
+	quest.13601F7D67FCED16.title: "§5Мировые уровни (Ctrl+T)"
+	quest.13A030954D66A597.quest_desc: ["Соберите §fОбычные§r и §aНеобычные чернила§r — их можно найти в данжах или сварить в Алхимическом котле."]
+	quest.13A030954D66A597.quest_subtitle: "§7Первые ступени алхимии"
+	quest.13A030954D66A597.title: "§aОбычные и Необычные чернила"
+	quest.147E14E7888E2D4F.quest_desc: ["§aNature's Compass§r находит любой биом Terralith, а §bExplorer's Compass§r указывает путь к данжам, крепостям и аренам боссов!"]
+	quest.147E14E7888E2D4F.quest_subtitle: "§7Поиск биомов и структур"
+	quest.147E14E7888E2D4F.title: "§aКомпасы исследователя"
+	quest.158B854F7EC56046.quest_desc: ["§cСпальный мешок§r позволяет пропустить ночь в путешествии, §aне сбивая§r вашу точку возрождения дома!"]
+	quest.158B854F7EC56046.quest_subtitle: "§7Comforts — сон в походе"
+	quest.158B854F7EC56046.title: "§cСпальный мешок"
+	quest.1600C18A7F540606.quest_desc: ["На §dКузне свитков§r создавайте заклинания нужной школы из чернил, бумаги и катализатора стихии."]
+	quest.1600C18A7F540606.quest_subtitle: "§7Создание заклинаний"
+	quest.1600C18A7F540606.title: "§dКузня свитков"
+	quest.168691FC71593F9B.quest_desc: ["Мод §bArtifacts§r добавляет десятки уникальных аксессуаров (облако в бутылке, сердце кристалла, когти, амулеты), которые надеваются в слоты §eCurios§r!"]
+	quest.168691FC71593F9B.quest_subtitle: "§7Реликвии подземелий"
+	quest.168691FC71593F9B.title: "§bАртефакты и слоты Curios"
+	quest.174DA1D74ED97572.quest_desc: ["Находите путевые камни в деревнях или создавайте свои, чтобы мгновенно перемещаться между базами, фермами и данжами."]
+	quest.174DA1D74ED97572.quest_subtitle: "§7Сеть телепортов Waystones"
+	quest.174DA1D74ED97572.title: "§bПутевой камень"
+	quest.1764510D2753D753.quest_desc: ["§5Незеритовая книга заклинаний§r — прочнейший и один из самых вместительных гримуаров в мире."]
+	quest.1764510D2753D753.quest_subtitle: "§7Книга верховного мага"
+	quest.1764510D2753D753.title: "§5Незеритовый гримуар"
+	quest.17BE36AC087E6F14.quest_desc: ["§bSeashelf§r дают высокий уровень Eterna и Arcana без лишнего риска Quanta."]
+	quest.17BE36AC087E6F14.quest_subtitle: "§7Баланс и высокая Arcana"
+	quest.17BE36AC087E6F14.title: "§bМорские полки"
+	quest.189B739D3807B04C.quest_desc: ["С модом §6Cozy Campfires§r отдых рядом с горящим костром согревает и постепенно восстанавливает здоровье в дальних походах!"]
+	quest.189B739D3807B04C.quest_subtitle: "§7Cozy Campfires — отдых и восстановление"
+	quest.189B739D3807B04C.title: "§6Уютный костёр"
+	quest.18F50819C4E6D04D.quest_desc: ["Вершина §6Create 6.0§r! §eFactory Gauge§r отслеживает запасы на складе и автоматически отправляет рецепты в производство, когда ресурсов не хватает!"]
+	quest.18F50819C4E6D04D.quest_subtitle: "§7Factory Gauge — автокрафт 6.0"
+	quest.18F50819C4E6D04D.title: "§6✦ Заводской датчик"
+	quest.193EE42DAA113E36.quest_desc: ["Мастер геомантии, обитающий в горных святилищах. Пройдите его испытание камнем и землёй!"]
+	quest.193EE42DAA113E36.quest_subtitle: "§7Sculptor (Mowzie's)"
+	quest.193EE42DAA113E36.title: "§2Скульптор (Tongbi)"
+	quest.1A3B037F464DC074.quest_desc: [
+		"В пещерах §eSpelunkery§r алмазы и изумруды добываются необработанными — отполируйте их на §bАлмазном точильном камне§r!"
+		"А §eМагнит предметов§r поможет удобно собирать руду в тесных шахтах."
+	]
+	quest.1A3B037F464DC074.quest_subtitle: "§7Алмазный точильный камень и Магнит"
+	quest.1A3B037F464DC074.title: "§bОгранка и Магнит Spelunkery"
+	quest.1A4E66EDDFA46FC2.quest_desc: ["Подключите §6Storage Controller§r к стене из сундуков и бочек — вы сможете скидывать предметы одним кликом и подключать склад к логистике §eCreate 6.0§r!"]
+	quest.1A4E66EDDFA46FC2.quest_subtitle: "§7Единый центр склада"
+	quest.1A4E66EDDFA46FC2.title: "§6Контроллер хранилища"
+	quest.1AAF723E7C01FB88.quest_desc: ["Добудьте §dАрканическую эссенцию§r в башнях магов, подземельях и с враждебных заклинателей — это фундамент всей магии §5Iron's Spells§r."]
+	quest.1AAF723E7C01FB88.quest_subtitle: "§7Первая искра колдовства"
+	quest.1AAF723E7C01FB88.title: "§dАрканическая эссенция"
+	quest.1C1B610DB6532C28.quest_desc: [
+		"Добро пожаловать в §6«Echoes of the Realm»§r — авторскую приключенческую сборку на §bMinecraft 1.21.1 (NeoForge, ~179 модов)§r!"
+		""
+		"§eЧто вас ждёт:§r"
+		"• Величественный живой мир (§aTectonic + Terralith + Geophilic + BloomingNature + Spelunkery§r) с десятками новых структур и уютным бытом."
+		"• §b12 уникальных Очей Края§r (§dEnd Remastered§r), обновлённые Незер (§cIncendium§r), Край (§5Nullscape§r) и §3Otherside§r."
+		"• §eИнженерия Create 6.0§r, боевая §dмагия Iron's Spells§r, аффиксы и самоцветы §5Apotheosis§r."
+		"• §cЭпичные боссы и враги§r — Mowzie's Mobs, все 8 титанов Cataclysm, Illager Invasion, Enderman & Creeper Overhaul!"
+	]
+	quest.1C1B610DB6532C28.quest_subtitle: "§7Minecraft 1.21.1 NeoForge • ~179 модов"
+	quest.1C1B610DB6532C28.title: "§6✦ Добро пожаловать в Echoes of the Realm!"
+	quest.1C674076A5A801C2.quest_desc: ["Наденьте рюкзак в слот спины Curios и открывайте клавишей §bB§r. Больше никакого нехватки места в пещерах!"]
+	quest.1C674076A5A801C2.quest_subtitle: "§7Sophisticated Backpacks"
+	quest.1C674076A5A801C2.title: "§6Походный рюкзак"
+	quest.1C6A4DAB8A547157.quest_desc: [
+		"Всё в §eCreate 6.0§r начинается с §bАндезитового сплава§r (андезит + самородки железа или цинка)."
+		"§6Совет:§r наведите курсор на любой механизм и зажмите §b[W]§r, чтобы открыть 3D-обучение §aPonder (Размышление)§r!"
+	]
+	quest.1C6A4DAB8A547157.quest_subtitle: "§7Основа механики Create"
+	quest.1C6A4DAB8A547157.title: "§eАндезитовый сплав"
+	quest.1E0AC701623E328C.quest_desc: ["Поймайте §cВсполоха (Blaze)§r пустой горелкой в Незере, поставьте её под Чашу и подбросьте уголь — теперь можно плавить §6Латунь§r!"]
+	quest.1E0AC701623E328C.quest_subtitle: "§7Нагрев Чаши для латуни"
+	quest.1E0AC701623E328C.title: "§cГорелка всполоха"
+	quest.1EE2250C2B4345E6.quest_desc: ["Приготовьте §eГовяжье рагу§r и §eСтейк с картофелем§r — они надолго сохраняют сытость и ускоряют регенерацию."]
+	quest.1EE2250C2B4345E6.quest_subtitle: "§7Энергия для сражений"
+	quest.1EE2250C2B4345E6.title: "§eФирменные блюда"
+	quest.202E3552F4A2F677.quest_desc: [
+		"Помимо 12 основных Очей на кольце, в мире есть ещё 4 альтернативных Ока:"
+		"• §aRogue Eye§r (храм джунглей), §eEvil Eye§r (торговля с мастером-священником),"
+		"• §bExotic Eye§r (крафт с дарами океана), §5Cryptic Eye§r (редкий шанс при зачаровании)."
+	]
+	quest.202E3552F4A2F677.quest_subtitle: "§7Ещё 4 альтернативных Ока"
+	quest.202E3552F4A2F677.title: "§dТайные Очи (Запасные)"
+	quest.2101BC2F31B75C1F.quest_desc: [
+		"§6ЛЕГЕНДАРНОЕ ДОСТИЖЕНИЕ!§r"
+		"Вы покорили все измерения, одолели Иссушителя, Хранителя, Дракона Края, Короля Мёртвых и всех восьмерых титанов Cataclysm!"
+		"Ваше имя навсегда вписано в хроники §6Echoes of the Realm§r!"
+	]
+	quest.2101BC2F31B75C1F.quest_subtitle: "§eАбсолютный триумф Echoes of the Realm"
+	quest.2101BC2F31B75C1F.title: "§6✦ Повелитель Мира"
+	quest.2411E40417E43A59.quest_desc: [
+		"В §6Echoes of the Realm§r обычные Очи Эндера не активируют портал!"
+		"Соберите §e12 уникальных Очей§r (из 16 существующих в мире) и вставьте их в древнюю рамку портала в обновлённой Крепости YUNG's."
+		"§7Вокруг этого узла расположено созвездие из 12 ключевых Очей!"
+	]
+	quest.2411E40417E43A59.quest_subtitle: "§7End Remastered — Великий поиск"
+	quest.2411E40417E43A59.title: "§b✦ 12 Очей Края"
+	quest.242BF4A3F0525541.quest_desc: ["Спуститесь в §5Катакомбы§r и победите бессмертного владыку некромантии!"]
+	quest.242BF4A3F0525541.quest_subtitle: "§7Босс Iron's Spells (Катакомбы)"
+	quest.242BF4A3F0525541.title: "§5Король Мёртвых"
+	quest.257D451162860556.quest_desc: ["Объединяйте пары одинаковых самоцветов на §bGem Cutting Table§r вплоть до §6Безупречных (Perfect)§r, а затем вставляйте их в снаряжение на столе кузнеца!"]
+	quest.257D451162860556.quest_subtitle: "§7Безупречные самоцветы"
+	quest.257D451162860556.title: "§bСтол огранки самоцветов"
+	quest.25B55E6A02770816.quest_desc: [
+		"§6Golem Overhaul§r добавляет множество новых големов-помощников и стражей: глиняных, медовых, угольных, свечных, бочковых и даже незеритовых!"
+		"Создайте §eГлиняную статую голема§r для начала знакомства."
+	]
+	quest.25B55E6A02770816.quest_subtitle: "§7Golem Overhaul"
+	quest.25B55E6A02770816.title: "§6Новые Големы"
+	quest.25D7452427CA77E5.quest_desc: ["Установите §6Станцию поезда§r и используйте §6Железнодорожный корпус§r, чтобы собрать собственный поезд с расписанием."]
+	quest.25D7452427CA77E5.quest_subtitle: "§7Сборка локомотива"
+	quest.25D7452427CA77E5.title: "§6Вокзал и поезда"
+	quest.260F4CBA532B04A9.quest_desc: [
+		"Мод §eSpelunkery§r преображает подземелья: залежи каменной соли, светящиеся палочки, необработанные самоцветы и верёвочные лестницы!"
+		"Скрафтите §eВерёвочные лестницы§r и §6Соляную лампу§r для безопасных спусков."
+	]
+	quest.260F4CBA532B04A9.quest_subtitle: "§7Spelunkery — исследование пещер"
+	quest.260F4CBA532B04A9.title: "§eСпелеология: Свет и Верёвки"
+	quest.2771EEA7B5B00D25.quest_desc: ["Одолейте §5Дракона Края§r на обновлённом острове YUNG's!"]
+	quest.2771EEA7B5B00D25.quest_subtitle: "§7Хозяин Пустоты"
+	quest.2771EEA7B5B00D25.title: "§5Дракон Края"
+	quest.27E99C66E15600E3.quest_desc: ["Валы передают вращение по прямой, а комбинация §eБольшой§r и §eМалой шестерни§r удваивает скорость вращения (RPM)!"]
+	quest.27E99C66E15600E3.quest_subtitle: "§7Передача вращения и скорости"
+	quest.27E99C66E15600E3.title: "§eВалы и шестерни"
+	quest.282560F9E4C32325.quest_desc: [
+		"В деревнях теперь патрулируют вооружённые §eСтражи (Guard Villagers)§r!"
+		"Вы можете выдавать им лучшую броню, мечи и луки (§bShift + ПКМ§r), чтобы они отбивали набеги и защищали ваших торговцев."
+	]
+	quest.282560F9E4C32325.quest_subtitle: "§7Guard Villagers — защита поселений"
+	quest.282560F9E4C32325.title: "§eСтражи деревень"
+	quest.29CEC659E68AB563.quest_desc: ["В измерении §3Otherside§r добудьте §bШаблон Хранителя§r и §bУсиленные осколки эха§r, чтобы выковать броню и оружие Хранителя!"]
+	quest.29CEC659E68AB563.quest_subtitle: "§7Сильнее Незерита — Deeper and Darker"
+	quest.29CEC659E68AB563.title: "§3✦ Броня Хранителя (Warden)"
+	quest.29F19FE0CD9F5AE1.quest_desc: ["Соберите §dImbuing Table§r из §5Illager Invasion§r — с помощью Священных самоцветов он повышает уровень зачарований на +1 сверх стандартного предела!"]
+	quest.29F19FE0CD9F5AE1.quest_subtitle: "§7Imbuing Table — чары за пределом"
+	quest.29F19FE0CD9F5AE1.title: "§dСтол насыщения"
+	quest.2A70B486A8B1C7F3.quest_desc: ["Выплавьте §8Незеритовые слитки§r и улучшите свою броню перед походом в Потусторонний мир и на титанов Cataclysm!"]
+	quest.2A70B486A8B1C7F3.quest_subtitle: "§7Подготовка к эндгейму"
+	quest.2A70B486A8B1C7F3.title: "§8Незеритовый рубеж"
+	quest.2A9B33EC2EBB2C43.quest_desc: ["С §eVisual Workbench§r предметы §aне выпадают§r из верстака при закрытии окна и красиво отображаются прямо на его столешнице!"]
+	quest.2A9B33EC2EBB2C43.quest_subtitle: "§7Visual Workbench"
+	quest.2A9B33EC2EBB2C43.title: "§eНаглядный верстак"
+	quest.2C1551575E5327DC.quest_desc: ["Шагните в §cНезер§r! Моды §6Incendium§r и §6YUNG's Better Nether Fortresses§r наполнили его новыми биомами, замками и смертельными испытаниями."]
+	quest.2C1551575E5327DC.quest_subtitle: "§7Огненные биомы и замки"
+	quest.2C1551575E5327DC.title: "§cНезер и Incendium"
+	quest.2C6DB942B6AA555D.quest_desc: ["Переносите найденные и созданные свитки в свою Книгу заклинаний на §dСтоле начертания§r!"]
+	quest.2C6DB942B6AA555D.quest_subtitle: "§7Запись свитков в книгу"
+	quest.2C6DB942B6AA555D.title: "§dСтол начертания"
+	quest.2CAE66D02E18C308.quest_desc: ["Подайте повышенную скорость вращения на §eМеханический миксер§r над §eЧашей (Basin)§r, чтобы смешивать сплавы и варить зелья."]
+	quest.2CAE66D02E18C308.quest_subtitle: "§7Сплавы, тесто и зелья"
+	quest.2CAE66D02E18C308.title: "§eМиксер и Чаша"
+	quest.2CE4484684B2ECFE.quest_desc: ["Складывайте все зачарованные книги в §6Library of Alexandria§r — она объединяет уровни чар и выдаёт любую нужную книгу в один клик!"]
+	quest.2CE4484684B2ECFE.quest_subtitle: "§7Хранилище всех чар"
+	quest.2CE4484684B2ECFE.title: "§6Библиотека Александрии"
+	quest.2D1174C5FF509321.quest_desc: ["Создайте §bUpgrade Orb§r (и стихийные сферы) и применяйте их на Арканической наковальне, чтобы добавить ману, силу школы или снижение перезарядки!"]
+	quest.2D1174C5FF509321.quest_subtitle: "§7Усиление брони и книг"
+	quest.2D1174C5FF509321.title: "§bСфера улучшений"
+	quest.2D5515A4CDC99829.quest_desc: ["Скрыто в §bиглу§r среди заснеженных биомов."]
+	quest.2D5515A4CDC99829.quest_subtitle: "§7Снежные иглу"
+	quest.2D5515A4CDC99829.title: "§bХолодное Око"
+	quest.2E660AE558F1D905.quest_desc: ["Добудьте кожу дракона и соберите §dDragonskin Spell Book§r — легендарную книгу с 12 слотами заклинаний!"]
+	quest.2E660AE558F1D905.quest_subtitle: "§7Легенда Края"
+	quest.2E660AE558F1D905.title: "§dГримуар из кожи дракона"
+	quest.2E924BE09E67F75D.quest_desc: ["§dWarp Stone§r позволяет телепортироваться к любому активированному путевому камню из любой точки мира!"]
+	quest.2E924BE09E67F75D.quest_subtitle: "§7Портативный телепорт"
+	quest.2E924BE09E67F75D.title: "§dКамень телепортации"
+	quest.2F15ED099DFFB72F.quest_desc: ["Выкуйте легендарный двуручный клинок §6The Incinerator§r из слитков Игнития — клавиша §bX§r высвобождает огненную волну!"]
+	quest.2F15ED099DFFB72F.quest_subtitle: "§7Клинок Пламени Игниса"
+	quest.2F15ED099DFFB72F.title: "§6Трофей: The Incinerator"
+	quest.2F7624A7705CA9E3.quest_desc: [
+		"Свяжите §6Stock Ticker§r со своей сетью и посадите рядом помощника (Blaze Burner или сиденье с мобом)."
+		"Заказывайте любые предметы со всех складов базы в один клик!"
+	]
+	quest.2F7624A7705CA9E3.quest_subtitle: "§7Stock Ticker — заказ вещей"
+	quest.2F7624A7705CA9E3.title: "§6Биржевой тикер"
+	quest.2F9D58D23FAC4D63.quest_desc: [
+		"Здесь собраны величайшие противники мира: §cИссушитель§r, §3Хранитель§r, §5Король Мёртвых§r, чемпионы §5Illager Invasion§r, 4 босса §bMowzie's Mobs§r и все 8 титанов §cL_Ender's Cataclysm§r!"
+		"§eСовет:§r для поиска арен Cataclysm крафтите специальные §6Очи§r (Eye of Flame, Mech, Abyss, Desert, Cursed, Storm, Void, Monstrous)!"
+	]
+	quest.2F9D58D23FAC4D63.quest_subtitle: "§7Все главные боссы Echoes of the Realm"
+	quest.2F9D58D23FAC4D63.title: "§c☠ Арена Титанов"
+	quest.2FE5D10D90B6D3A8.quest_desc: [
+		"§eОсновные клавиши сборки:§r"
+		"• §bC§r — Зум (§fZume§r, колёсико мыши меняет приближение)"
+		"• §bB§r — Открыть рюкзак (§bAlt+C§r — взаимодействие с сундуком)"
+		"• §bG§r — Открыть эту книгу квестов (§fFTB Quests§r), §bH§r — Помощь / быстрый доступ"
+		"• §bM§r — Большая карта (§fXaero World Map§r), §bN§r — Новая метка, §bU§r — Список меток"
+		"• §bZ§r — Увеличить миникарту, §bY§r — Настройки миникарты, §b\\§r — Настройки большой карты"
+		"• §bK§r — История смертей (§fCorpse§r)"
+		"• §bCtrl+T§r — Мировые уровни (§5Apotheosis World Tiers§r)"
+		"• §bF6§r / §bF7§r / §bF8§r — Шейдеры Iris (Вкл/Выкл / Выбор / Перезагрузка)"
+	]
+	quest.2FE5D10D90B6D3A8.quest_subtitle: "§7Настроенная шпаргалка управления"
+	quest.2FE5D10D90B6D3A8.title: "§bКлавиши: Основные и Карта"
+	quest.2FFAE21772CE1CAF.quest_desc: [
+		"• §aFPS и движок:§r Sodium + Iris, Lithium, ScalableLux, KryptonFoxified, Dynamic FPS, ModernFix, FerriteCore, ImmediatelyFast, EntityCulling, MoreCulling, NoisiumForked, FastSuite / FastWorkbench / FastFurnace."
+		"• §eФиксы и QoL:§r Let Me Despawn, Get It Together, Drops!, Model Gap Fix, Packet Fixer, No Chat Reports, AttributeFix, Corpse x Curios Compat, Jade Addons, Waystones Teleport Pets."
+		"• §bИнтерфейс:§r EMI + JEI, Jade, AppleSkin, Xaero Maps, IPN, Mouse Tweaks, Zume, Visual Workbench, Easy Anvils, Easy Magic, FallingTree, Ore Harvester."
+	]
+	quest.2FFAE21772CE1CAF.quest_subtitle: "§7FPS, стабильность и комфорт"
+	quest.2FFAE21772CE1CAF.title: "§bМоды: Оптимизация, Фиксы и Интерфейс"
+	quest.31C975D8AA98C460.quest_desc: ["Проклятый полководец Ледяной Тюрьмы. За победу дарует §bСлитки Курсия§r для проклятого арсенала!"]
+	quest.31C975D8AA98C460.quest_subtitle: "§7Frosted Prison (Снега • Cursed Eye)"
+	quest.31C975D8AA98C460.title: "§bМаледиктус"
+	quest.32A977E3B8769969.quest_desc: [
+		"Сборка идеально настроена для совместной игры:"
+		"• Откройте §bFTB Teams§r (значок группы в инвентаре) или введите §a/ftbteams party create§r, чтобы объединить прогресс квестов."
+		"• Мод §eLootr§r делает каждый сундук в данжах §6индивидуальным§r — каждый игрок открывает свою копию добычи!"
+	]
+	quest.32A977E3B8769969.quest_subtitle: "§7Общий прогресс и честный лут"
+	quest.32A977E3B8769969.title: "§aКооп с другом: FTB Teams + Lootr"
+	quest.32F59950866F3AC4.quest_desc: ["Улучшенный §6Reforging Table§r открывает перековку до §5Эпического§r и §6Мифического§r уровней!"]
+	quest.32F59950866F3AC4.quest_subtitle: "§7Мифическое качество!"
+	quest.32F59950866F3AC4.title: "§6Стол перековки"
+	quest.348A443CDEF6BA22.quest_desc: ["Отыщите карту сокровищ на затонувшем корабле и откопайте §8зарытый клад§r."]
+	quest.348A443CDEF6BA22.quest_subtitle: "§7Зарытые клады"
+	quest.348A443CDEF6BA22.title: "§8Чёрное Око"
+	quest.3568E6A691E8CD99.quest_desc: ["Обновите книгу до §eЗолотой§r и §bАлмазной§r — больше слотов под заклинания и солидный бонус к мане."]
+	quest.3568E6A691E8CD99.quest_subtitle: "§7Продвинутые книги"
+	quest.3568E6A691E8CD99.title: "§bЗолотой и Алмазный гримуары"
+	quest.364120ADE71EEA31.quest_desc: ["§eEasy Anvils§r сохраняет предметы внутри наковальни, позволяет бесплатно переименовывать вещи с цветами и чинить саму наковальню железными блоками!"]
+	quest.364120ADE71EEA31.quest_subtitle: "§7Easy Anvils"
+	quest.364120ADE71EEA31.title: "§eУмная наковальня"
+	quest.381A623A3F4B5A2A.quest_desc: ["Можно найти в сундуках §7заброшенных шахт§r (YUNG's Better Mineshafts)."]
+	quest.381A623A3F4B5A2A.quest_subtitle: "§7Заброшенные шахты"
+	quest.381A623A3F4B5A2A.title: "§7Потерянное Око"
+	quest.381DA376B2E49DE2.quest_desc: ["Выпадает при победе над §cИссушителем§r!"]
+	quest.381DA376B2E49DE2.quest_subtitle: "§7Трофей с Иссушителя"
+	quest.381DA376B2E49DE2.title: "§8Око Иссушителя"
+	quest.385F5A6298302348.quest_desc: ["Вставьте §bМагнит§r (притягивает лут прямо в рюкзак) и §aАвтокормление§r (кормит вас автоматически, когда вы голодны)!"]
+	quest.385F5A6298302348.quest_subtitle: "§7Магнит и Автокормление"
+	quest.385F5A6298302348.title: "§bУлучшения рюкзака"
+	quest.3979B98B6CE4A9DF.quest_desc: ["Найдите §bЭлитры§r на корабле Края и поднимитесь в небо над горами Tectonic!"]
+	quest.3979B98B6CE4A9DF.quest_subtitle: "§7Покорение небес"
+	quest.3979B98B6CE4A9DF.title: "§bКрылья Пустоты"
+	quest.3A82B182457B6EB9.quest_desc: ["Золотой рюкзак вмещает уже почти двойной сундук и 3 модуля улучшений!"]
+	quest.3A82B182457B6EB9.quest_subtitle: "§7Вместимость искателя"
+	quest.3A82B182457B6EB9.title: "§eЗолотой рюкзак"
+	quest.3B372BCB7668D8C3.quest_desc: ["Ножом можно добывать солому из травы и разделывать мясо, рыбу и овощи на разделочной доске — выход ингредиентов выше, чем в обычном крафте!"]
+	quest.3B372BCB7668D8C3.quest_subtitle: "§7Заготовка продуктов"
+	quest.3B372BCB7668D8C3.title: "§eРазделочная доска и нож"
+	quest.3B636DA65318C90D.quest_desc: ["Соберите пару §eДробильных колёс§r на механических сборщиках — они перемалывают руды с повышенным выходом и дробят камень в ценные ресурсы!"]
+	quest.3B636DA65318C90D.quest_subtitle: "§7Удвоение и переработка руд"
+	quest.3B636DA65318C90D.title: "§eДробильные колёса"
+	quest.3B703D3845970197.quest_desc: ["Мод §eAmendments§r улучшает ванильные блоки: фонари качаются на ветру и вешаются на стены, котлы хранят зелья, а §bБутылка краски§r позволяет смешивать цвета!"]
+	quest.3B703D3845970197.quest_subtitle: "§7Детализированный ванильный уют"
+	quest.3B703D3845970197.title: "§eФонари и Amendments"
+	quest.3C9DB054C1E92D67.quest_desc: [
+		"Ночной мир стал куда опаснее и разнообразнее:"
+		"• §2Creeper Overhaul§r и §5Enderman Overhaul§r — уникальные биомные криперы и эндермены со своими способностями и редким лутом."
+		"• §8Nyf's Spiders§r — пауки теперь ползают по стенам и потолкам!"
+		"• §bVariants&Ventures§r и §6Pillager Caravans§r — новые нежить-варианты и бродячие караваны разбойников."
+	]
+	quest.3C9DB054C1E92D67.quest_subtitle: "§7Enderman & Creeper Overhaul, Nyf's Spiders"
+	quest.3C9DB054C1E92D67.title: "§cНовые опасности ночи"
+	quest.3D90456D6CC0F96E.quest_desc: ["В подземных лагерях встречаются сундуки-ловушки — §cМимики§r! Победите Мимика, чтобы гарантированно получить редкий артефакт!"]
+	quest.3D90456D6CC0F96E.quest_subtitle: "§7Коварный сундук подземелий"
+	quest.3D90456D6CC0F96E.title: "§cОхота на Мимика"
+	quest.3DC468D4466F00CB.quest_desc: ["Прикрепите §6Паровой двигатель (Steam Engine)§r к нагретому резервуару — тысячи и десятки тысяч SU для целого завода!"]
+	quest.3DC468D4466F00CB.quest_subtitle: "§7Индустриальная мощь"
+	quest.3DC468D4466F00CB.title: "§6Паровой двигатель"
+	quest.3DFAAB80071062B3.quest_desc: ["§eVillagersPlus§r добавляет новые профессии жителям! Поставьте §bСтол алхимика§r и §7Дробильщик руды§r в деревне, чтобы открыть выгодные сделки."]
+	quest.3DFAAB80071062B3.quest_subtitle: "§7Алхимик и Дробильщик"
+	quest.3DFAAB80071062B3.title: "§eРемесло VillagersPlus"
+	quest.3EFF2C55BD91AC39.quest_desc: ["Создайте §6Медную книгу заклинаний§r и наденьте её в слот §dSpellbook§r (Curios). Используйте §bR§r для колеса заклинаний и §bV§r для каста!"]
+	quest.3EFF2C55BD91AC39.quest_subtitle: "§7Первые чары в слоте Curios"
+	quest.3EFF2C55BD91AC39.title: "§6Медная книга заклинаний"
+	quest.3F6386C5073622C8.quest_desc: ["Превращает слитки в §eпластины§r (железные, медные, золотые, латунные) и спрессовывает ресурсы в Чаше."]
+	quest.3F6386C5073622C8.quest_subtitle: "§7Штамповка пластин"
+	quest.3F6386C5073622C8.title: "§eМеханический пресс"
+	quest.3F6E0EC5F5D02BE0.quest_desc: [
+		"Скрафтите железную кирку и топор. В этой сборке работают §aFallingTree§r и §aOre Harvester§r!"
+		"Удерживайте §bShift§r при рубке дерева или добыче жилы руды, чтобы собрать всё целиком за один удар."
+	]
+	quest.3F6E0EC5F5D02BE0.quest_subtitle: "§7FallingTree и Ore Harvester"
+	quest.3F6E0EC5F5D02BE0.title: "§aПервые инструменты"
+	quest.401DC78BA5A9A8C0.quest_desc: [
+		"Во время путешествий обязательно осматривайте новые структуры:"
+		"• §eStructory & Structory: Towers§r — заброшенные башни, лагеря и древние руины по всему миру."
+		"• §bHopo Better Ruined Portals & Underwater Ruins§r — масштабные разрушенные порталы и затопленные храмы."
+		"• §2Wandering Ribbit§r — бродячий лягушонок-торговец, встречающийся на тропах!"
+	]
+	quest.401DC78BA5A9A8C0.quest_subtitle: "§7Башни, порталы, подводные руины и Риббит"
+	quest.401DC78BA5A9A8C0.title: "§bРуины Structory и Hopo"
+	quest.406F25E295BA14C7.quest_desc: ["§eDeployer§r имитирует руку игрока — он необходим для последовательной сборки (Sequenced Assembly) точных механизмов и поездов!"]
+	quest.406F25E295BA14C7.quest_subtitle: "§7Deployer — сборочные линии"
+	quest.406F25E295BA14C7.title: "§eАвтономный активатор"
+	quest.4143344B0931590F.quest_desc: ["С §dEasy Magic§r лазурит остаётся внутри стола зачарований, а список доступных чар можно обновлять за небольшую плату опытом и лазуритом!"]
+	quest.4143344B0931590F.quest_subtitle: "§7Easy Magic"
+	quest.4143344B0931590F.title: "§dУдобное зачарование"
+	quest.42C6A0F79F0C0D1A.quest_desc: ["Создаётся из §7Души нежити§r, выпадающей со скелетов-всадников во время грозы."]
+	quest.42C6A0F79F0C0D1A.quest_subtitle: "§7Душа нежити"
+	quest.42C6A0F79F0C0D1A.title: "§7Око Нежити"
+	quest.43B90A38AA290EAB.quest_desc: ["Поставьте на стол §6Запечённую курицу§r и §6Пастуший пирог§r — их можно есть прямо со стола порциями всей компанией!"]
+	quest.43B90A38AA290EAB.quest_subtitle: "§7Накрой стол для друзей"
+	quest.43B90A38AA290EAB.title: "§6Праздничный пир"
+	quest.43CCCBC852BDA562.quest_desc: [
+		"§dМагия (Iron's Spells):§r §bR§r — Колесо заклинаний, §bV§r — Применить заклинание."
+		"§cБоевые способности:§r"
+		"• §bMouse4§r — Колесо способностей §6Очков Абсолютной Ауры§r (удержание — выбор, нажатие — активация)."
+		"• §bX§r — Способность оружия §cCataclysm§r; §bAlt+1/2/3§r — Шлем / Нагрудник / Ботинки Cataclysm."
+		"• §bAlt+B§r / §bAlt+V§r — Способности §3Deeper and Darker§r; §bAlt+Q§r — Колчан."
+		"§eСтройка и добыча:§r"
+		"• §bAlt+R§r — Меню §6Effortless Building§r, §bAlt+E§r — Модификаторы, §bCtrl+Z / Ctrl+Y§r — Отмена/Повтор."
+		"• §bShift§r при рубке дерева (§aFallingTree§r) или копке руды (§aOre Harvester§r) — добыть всю жилу/дерево!"
+		"§aИнвентарь:§r §bAlt+ЛКМ§r — замочек слота, §bR+C§r — настройки IPN, §bShift+ПКМ§r пустой рукой — поднять сундук/моба (§fCarry On§r)."
+	]
+	quest.43CCCBC852BDA562.quest_subtitle: "§7Способности и удобство"
+	quest.43CCCBC852BDA562.title: "§cКлавиши: Бой, Магия, Стройка, Добыча"
+	quest.4441BB0DDAF47E1C.quest_desc: ["Соберите 3 черепа скелета-иссушителя и песок душ, чтобы призвать §8Иссушителя§r и добыть §eЗвезду Незера§r (и Око Иссушителя)!"]
+	quest.4441BB0DDAF47E1C.quest_subtitle: "§7Повелитель увядания"
+	quest.4441BB0DDAF47E1C.title: "§8Иссушитель"
+	quest.44481936B434E269.quest_desc: ["Смешайте медь и цинк в разогретой Чаше, чтобы получить §6Латунные слитки§r."]
+	quest.44481936B434E269.quest_subtitle: "§7Сплав меди и цинка"
+	quest.44481936B434E269.title: "§6Латунные слитки"
+	quest.47F53F1ECCD069DD.quest_desc: [
+		"• §eCreate 6.0§r — механизмы, паровые двигатели, поезда и складская логистика с упаковщиками и биржевыми тикерами!"
+		"• §bSophisticated Backpacks & Storage§r — рюкзаки, сундуки, бочки и контроллеры."
+		"• §aWaystones§r, §aEffortless Building§r, §aConstruction Sticks§r, §aBridging Mod§r, §aSimple Backups§r."
+	]
+	quest.47F53F1ECCD069DD.quest_subtitle: "§7Create 6.0 и хранение"
+	quest.47F53F1ECCD069DD.title: "§eМоды: Инженерия и Логистика"
+	quest.4A25D6751EC12AC0.quest_desc: ["Находится в сокровищницах §6бастионов Незера§r."]
+	quest.4A25D6751EC12AC0.quest_subtitle: "§7Бастионы пиглинов"
+	quest.4A25D6751EC12AC0.title: "§6Проклятое Око"
+	quest.4AE26BA5C9A831AA.quest_desc: ["§eItem Vault§r — гигантское мультиблочное хранилище, идеально работающее в связке с упаковщиками §6Create 6.0§r!"]
+	quest.4AE26BA5C9A831AA.quest_subtitle: "§7Item Vault — база склада 6.0"
+	quest.4AE26BA5C9A831AA.title: "§eХранилище предметов"
+	quest.4B62EBFE535E0493.quest_desc: ["Вождь саванны, повелевающий солнечными лучами и племенем Умвутана. Дарует §6Sol Visage§r."]
+	quest.4B62EBFE535E0493.quest_subtitle: "§7Umvuthi (Mowzie's)"
+	quest.4B62EBFE535E0493.title: "§6Умвути, Птица Солнца"
+	quest.4B63750BB30F8B2D.quest_desc: ["Владыка океанской бездны в Затонувшем Городе. Запаситесь подводным дыханием и лучшей бронёй!"]
+	quest.4B63750BB30F8B2D.quest_subtitle: "§7Sunken City (Океан • Abyss Eye)"
+	quest.4B63750BB30F8B2D.title: "§3Левиафан"
+	quest.4BE9ADB938A71C80.quest_desc: ["Скрафтите органический компост и дождитесь его превращения в §2Rich Soil§r. На вскопанной плодородной почве культуры растут быстрее и не вытаптываются!"]
+	quest.4BE9ADB938A71C80.quest_subtitle: "§7Ускоренный рост урожая"
+	quest.4BE9ADB938A71C80.title: "§2Плодородная почва"
+	quest.4C571D98F92477D9.quest_desc: ["На §5Augmenting Table§r можно заменять и улучшать отдельные аффиксы на вашем лучшем оружии и броне!"]
+	quest.4C571D98F92477D9.quest_subtitle: "§7Точная доводка аффиксов"
+	quest.4C571D98F92477D9.title: "§5Стол аугментации"
+	quest.4E18816A3EA69D4B.quest_desc: ["§eМешок (Sack)§r — удобная переносная сумка (тяжелеет, если носить много), а §eВерёвка (Rope)§r позволяет спускаться в глубокие пещеры и спускать блоки!"]
+	quest.4E18816A3EA69D4B.quest_subtitle: "§7Supplementaries"
+	quest.4E18816A3EA69D4B.title: "§eМешок и Верёвка"
+	quest.4E7DFCBFBB3C4C6F.quest_desc: ["Войдите в §3Otherside§r — мрачное измерение скалка, где скрыты материалы для брони Хранителя и древние храмы!"]
+	quest.4E7DFCBFBB3C4C6F.quest_subtitle: "§7Deeper and Darker"
+	quest.4E7DFCBFBB3C4C6F.title: "§3✦ Потусторонний мир (Otherside)"
+	quest.4ECA0742548C5124.quest_desc: ["Гигантский голем из незерита и лавы. За победу дарует основу для §6Infernal Forge§r и §6Monstrous Helm§r!"]
+	quest.4ECA0742548C5124.quest_subtitle: "§7Soul Blacksmith (Незер • Monstrous Eye)"
+	quest.4ECA0742548C5124.title: "§cНезеритовое Чудовище"
+	quest.4F82805045FF456C.quest_desc: ["Алмазный рюкзак (а затем и Незеритовый) — вершина мобильного хранения с 5 слотами модулей."]
+	quest.4F82805045FF456C.quest_subtitle: "§7Огромный походный склад"
+	quest.4F82805045FF456C.title: "§bАлмазный рюкзак"
+	quest.51FEBDEB75267540.quest_desc: ["Направьте поток воды вдоль лопастей §bВодяного колеса§r, чтобы запустить первые станки."]
+	quest.51FEBDEB75267540.quest_subtitle: "§7Первый генератор SU"
+	quest.51FEBDEB75267540.title: "§bВодяное колесо"
+	quest.53FA2C53BEAE54B3.quest_desc: ["Установите §6Плиту (Stove)§r и поставьте сверху §6Котелок (Cooking Pot)§r. Готовьте сытные супы и рагу, дающие баффы §eКомфорт§r и §eНасыщение§r!"]
+	quest.53FA2C53BEAE54B3.quest_subtitle: "§7Плита и Котелок"
+	quest.53FA2C53BEAE54B3.title: "§6Кухня Farmer's Delight"
+	quest.552D59D3ADFCA9CE.quest_desc: ["Повелительница штормов и молний в океанском Акрополе — одно из самых зрелищных сражений сборки!"]
+	quest.552D59D3ADFCA9CE.quest_subtitle: "§7Acropolis (Океан • Storm Eye)"
+	quest.552D59D3ADFCA9CE.title: "§9Сцилла"
+	quest.55358CCF8C0798A4.quest_desc: [
+		"• §aFarmer's Delight§r — полноценная кулинария и пиры."
+		"• §6Comforts§r (спальники и гамаки), §6Supplementaries + Amendments§r, §6Handcrafted§r."
+		"• §bNaturalist§r (животные), §bGolem Overhaul§r, §bVillagersPlus§r, §bRibbits§r (деревни лягушат)."
+	]
+	quest.55358CCF8C0798A4.quest_subtitle: "§7Еда, декор и обитатели"
+	quest.55358CCF8C0798A4.title: "§2Моды: Уют и Живой Мир"
+	quest.566BE027125E00AF.quest_desc: ["Улучшите рюкзак до железного — больше слотов для добычи и дополнительный слот под модули."]
+	quest.566BE027125E00AF.quest_subtitle: "§7Первый уровень расширения"
+	quest.566BE027125E00AF.title: "§fЖелезный рюкзак"
+	quest.58ECFF3562679566.quest_desc: ["При входе в каждый новый биом или измерение на экране появляется атмосферный заголовок §bTraveler's Titles§r — наслаждайтесь атмосферой открытий!"]
+	quest.58ECFF3562679566.quest_subtitle: "§7Traveler's Titles"
+	quest.58ECFF3562679566.title: "§bТитулы путешественника"
+	quest.59A5B50BEB52BEA2.quest_desc: [
+		"§aBloomingNature§r, §aSerene Shrubbery§r и §aGrassier Grass§r наполняют луга, болота и берега новыми деревьями, цветами и прибрежной растительностью!"
+		"Соберите §2Рогоз (Cattail)§r и §2Тростник (Reed)§r у воды."
+	]
+	quest.59A5B50BEB52BEA2.quest_subtitle: "§7[Let's Do] BloomingNature"
+	quest.59A5B50BEB52BEA2.title: "§aЦветущая природа"
+	quest.5A4F54C5A0B8852C.quest_desc: ["§dEndshelf§r выводят ваш стол зачарования на эндгейм-уровень!"]
+	quest.5A4F54C5A0B8852C.quest_subtitle: "§7Магия Края для стола"
+	quest.5A4F54C5A0B8852C.title: "§dЭндер полки"
+	quest.5A8C2E62CBEABFA9.quest_desc: ["С §6Молотком Handcrafted§r вы меняете стиль мебели и облицовки, а §fПодушки§r превращают обычные стулья и диваны в мягкую уютную мебель!"]
+	quest.5A8C2E62CBEABFA9.quest_subtitle: "§7Handcrafted — стиль дома"
+	quest.5A8C2E62CBEABFA9.title: "§6Молоток и Подушки"
+	quest.5B4E8093BE0EDAD2.quest_desc: ["Сундуки и бочки §6Sophisticated Storage§r поддерживают поиск, сортировку, перекраску и модули увеличения стаков."]
+	quest.5B4E8093BE0EDAD2.quest_subtitle: "§7Sophisticated Storage"
+	quest.5B4E8093BE0EDAD2.title: "§6Умное хранилище"
+	quest.5B70F3F49B572DBC.quest_desc: ["Крафтится из §5Ведьминого зрачка§r, выпадающего с ведьм в болотных хижинах."]
+	quest.5B70F3F49B572DBC.quest_subtitle: "§7Алхимия ведьм"
+	quest.5B70F3F49B572DBC.title: "§5Ведьмино Око"
+	quest.5BD712ED868E3FFA.quest_desc: ["Создайте §cHellshelf§r — они повышают Eterna и Quanta, открывая доступ к сверхмощным чарам!"]
+	quest.5BD712ED868E3FFA.quest_subtitle: "§7Зачарования выше 30 уровня"
+	quest.5BD712ED868E3FFA.title: "§cАдские полки"
+	quest.5E9DA1D0845F5708.quest_desc: ["Хранится в сундуках §cкрепостей Незера§r (YUNG's Better Nether Fortresses)."]
+	quest.5E9DA1D0845F5708.quest_subtitle: "§7Крепости Незера"
+	quest.5E9DA1D0845F5708.title: "§cОко Незера"
+	quest.5EC4686E2CE1E4F3.quest_desc: ["Добудьте или сварите §6Легендарные чернила§r — пик магической алхимии!"]
+	quest.5EC4686E2CE1E4F3.quest_subtitle: "§7Высший уровень чар"
+	quest.5EC4686E2CE1E4F3.title: "§6Легендарные чернила"
+	quest.5F9D9EC2D6B92B46.quest_desc: ["§bБольшое водяное колесо§r вращается вдвое медленнее, но даёт вдвое больше стресс-единиц (SU)!"]
+	quest.5F9D9EC2D6B92B46.quest_subtitle: "§7Двойная мощность"
+	quest.5F9D9EC2D6B92B46.title: "§bБольшое водяное колесо"
+	quest.603EB62E0886047F.quest_desc: ["Наделяйте обычное оружие и броню случайными аффиксами и гнёздами на §eSimple Reforging Table§r!"]
+	quest.603EB62E0886047F.quest_subtitle: "§7Аффиксы на любое снаряжение"
+	quest.603EB62E0886047F.title: "§eПростой стол перековки"
+	quest.6041AC17518F09D5.quest_desc: ["§5Draconic Endshelf§r — одна из сильнейших полок Apothic Enchanting, открывающая максимальные уровни зачарований!"]
+	quest.6041AC17518F09D5.quest_subtitle: "§7Предел совершенства чар"
+	quest.6041AC17518F09D5.title: "§5Драконья полка"
+	quest.60B349B7435F2439.quest_desc: ["Соберите дубовый стол, стул и диван из §dHandcrafted§r — на всей мебели можно по-настоящему сидеть!"]
+	quest.60B349B7435F2439.quest_subtitle: "§7Мебель Handcrafted"
+	quest.60B349B7435F2439.title: "§dУютная гостиная"
+	quest.61DA40FF8ED1A3CD.quest_desc: ["Выпадает с §3Древнего стража§r в обновлённой подводной крепости YUNG's."]
+	quest.61DA40FF8ED1A3CD.quest_subtitle: "§7Подводная крепость"
+	quest.61DA40FF8ED1A3CD.title: "§3Око Стража"
+	quest.6257BD2934418288.quest_desc: ["Спрятано в сундуках древних §eпустынных пирамид§r."]
+	quest.6257BD2934418288.quest_subtitle: "§7Пустынные пирамиды"
+	quest.6257BD2934418288.title: "§eДревнее Око"
+	quest.62714958B253CE89.quest_desc: ["§5Эпические чернила§r открывают заклинания высокого ранга, способные стирать целые отряды врагов!"]
+	quest.62714958B253CE89.quest_subtitle: "§7Мощь архимага"
+	quest.62714958B253CE89.title: "§5Эпические чернила"
+	quest.63A9EA1C56BED730.quest_desc: ["Повесьте §aГамак§r между двумя столбами с помощью верёвки и гвоздей, чтобы §eпереждать день§r и сразу перейти к ночи (удобно для охоты на монстров)."]
+	quest.63A9EA1C56BED730.quest_subtitle: "§7Comforts — пропуск дня"
+	quest.63A9EA1C56BED730.title: "§aГамак"
+	quest.641EFB4DDDF2651F.quest_desc: ["Объедините несколько §bFluid Tank§r в мультиблочный котёл над источниками тепла и подайте воду помпой."]
+	quest.641EFB4DDDF2651F.quest_subtitle: "§7Основа парового котла"
+	quest.641EFB4DDDF2651F.title: "§bЖидкостный резервуар"
+	quest.64E23534E8096E7B.quest_desc: ["Спрятано на верхних этажах §aаванпостов разбойников§r."]
+	quest.64E23534E8096E7B.quest_subtitle: "§7Аванпосты разбойников"
+	quest.64E23534E8096E7B.title: "§aИскажённое Око"
+	quest.650FAC734264CD1E.quest_desc: ["Вставив 12 уникальных Очей, войдите в §dКрай§r! Моды §5Nullscape§r и §5YUNG's Better End Island§r преобразили острова пустоты до неузнаваемости."]
+	quest.650FAC734264CD1E.quest_subtitle: "§7Портал открыт!"
+	quest.650FAC734264CD1E.title: "§d✦ Край и Nullscape"
+	quest.65336438A2DFAAC8.quest_desc: ["Создайте партию §eЖелезнодорожных путей§r — поезда Create ездят даже через порталы Незера и возят огромные грузы!"]
+	quest.65336438A2DFAAC8.quest_subtitle: "§7Сеть для поездов"
+	quest.65336438A2DFAAC8.title: "§eЖелезные дороги"
+	quest.65710DA83264469A.quest_desc: ["В §bБанку (Jar)§r можно складывать печенье, зелья и даже маленьких существ, а §bГлобус§r показывает координаты при вращении!"]
+	quest.65710DA83264469A.quest_subtitle: "§7Декор и коллекционирование"
+	quest.65710DA83264469A.title: "§bБанка и Глобус"
+	quest.65F57590CC26FECD.quest_desc: ["Победите §5Дракона Края§r, чтобы открыть внешние острова Nullscape и путь к Разрушенной Цитадели Хранителя Края!"]
+	quest.65F57590CC26FECD.quest_subtitle: "§7Освобождение Края"
+	quest.65F57590CC26FECD.title: "§5☠ Дракон Края"
+	quest.672B96F2832AFBE3.quest_desc: [
+		"• §bEnd Remastered§r — 12 уникальных Очей Края для портала."
+		"• §cL_Ender's Cataclysm§r (8 титанов), §cMowzie's Mobs§r, §cIllager Invasion§r."
+		"• §eМобы и встречи:§r §aGuard Villagers§r, §6Pillager Caravans§r, §5Enderman Overhaul§r, §2Creeper Overhaul§r, §bVariants&Ventures§r, §8Nyf's Spiders§r."
+		"• §5Apotheosis + Apothic Enchanting§r, §dIron's Spells 'n Spellbooks§r и §eArtifacts§r."
+	]
+	quest.672B96F2832AFBE3.quest_subtitle: "§7Очи, боссы, встречи, магия и аффиксы"
+	quest.672B96F2832AFBE3.title: "§cМоды: Прохождение, Мобы и Боссы"
+	quest.682F4CEA996A17CC.quest_desc: ["Сразитесь со слепым титаном Глубокой Тьмы и заберите его §bСердце Глубин§r!"]
+	quest.682F4CEA996A17CC.quest_subtitle: "§7Ужас Глубокой Тьмы"
+	quest.682F4CEA996A17CC.title: "§3Хранитель (Warden)"
+	quest.685D75D3E0F0ED36.quest_desc: ["Стол зачарования теперь управляется тремя параметрами: §aEterna§r (макс. уровень), §cQuanta§r (разброс силы) и §dArcana§r (редкость и число чар). Начните с классических книжных полок!"]
+	quest.685D75D3E0F0ED36.quest_subtitle: "§7Eterna, Quanta и Arcana"
+	quest.685D75D3E0F0ED36.title: "§eОсновы Apothic Enchanting"
+	quest.68E4CD8511DDA494.quest_desc: ["§6Сковороду (Skillet)§r можно поставить на костёр или плиту, а можно держать в руке и жарить еду прямо над костром в походе!"]
+	quest.68E4CD8511DDA494.quest_subtitle: "§7Жарка на ходу"
+	quest.68E4CD8511DDA494.title: "§6Походная сковорода"
+	quest.6A2C08C50BC2DA69.quest_desc: [
+		"• §eCarry On:§r зажмите §bShift + ПКМ§r пустой рукой, чтобы перенести сундук вместе с вещами или животное!"
+		"• §cCorpse:§r при смерти ваши вещи надёжно сохраняются в теле (включая слоты Curios!). Нажмите §bK§r, чтобы посмотреть координаты смерти."
+	]
+	quest.6A2C08C50BC2DA69.quest_subtitle: "§7Carry On и Corpse"
+	quest.6A2C08C50BC2DA69.title: "§7Перенос и Смерть без потерь"
+	quest.6B4C9EC4F9723C75.quest_desc: ["В болотах прячутся крошечные деревни §2Риббитов (Ribbits)§r! Они играют на музыкальных инструментах, торгуют редкими вещами и украшают дома §eБолотными фонарями§r."]
+	quest.6B4C9EC4F9723C75.quest_subtitle: "§7Очаровательные лягушата болот"
+	quest.6B4C9EC4F9723C75.title: "§2Деревня Риббитов"
+	quest.6BBFD5EB8E84CB7C.quest_desc: [
+		"С §2Immersive Weathering§r мир стареет и дышит: камни покрываются мхом и трещинами, с деревьев опадает листва и кора, а зимой растут сосульки!"
+		"Добудьте §aПучок мха (Moss Clump)§r и §6Блок мульчи (Mulch)§r."
+	]
+	quest.6BBFD5EB8E84CB7C.quest_subtitle: "§7Immersive Weathering"
+	quest.6BBFD5EB8E84CB7C.title: "§2Живая эрозия"
+	quest.6C9D2ECA57079FB6.quest_desc: [
+		"Победите §3Хранителя (Warden)§r и добудьте §bHeart of the Deep§r."
+		"Очистите центральный портал Древнего Города от скалк-жил и активируйте его Сердцем Глубин!"
+	]
+	quest.6C9D2ECA57079FB6.quest_subtitle: "§7Ключ к Древнему Городу"
+	quest.6C9D2ECA57079FB6.title: "§3Сердце Глубин"
+	quest.6D52BBA00240D456.quest_desc: ["Обитает в подземных каменных залах. Уклоняйтесь от удара топором и бейте в спину, пока топор застрял в полу!"]
+	quest.6D52BBA00240D456.quest_subtitle: "§7Ferrous Wroughtnaut (Mowzie's)"
+	quest.6D52BBA00240D456.title: "§7Железный Рыцарь"
+	quest.6E1254D7C4102F64.quest_desc: ["Дремлет в снежных биомах, охраняя §bЛедяной кристалл§r. Бойтесь его ледяного дыхания!"]
+	quest.6E1254D7C4102F64.quest_subtitle: "§7Frostmaw (Mowzie's)"
+	quest.6E1254D7C4102F64.title: "§bЛедяная Пасть"
+	quest.6E1A367CBE6E99F7.quest_desc: ["Поставьте §bStock Link§r на Упаковщик, чтобы подключить этот склад к беспроводной логистической сети!"]
+	quest.6E1A367CBE6E99F7.quest_subtitle: "§7Stock Link — единая сеть"
+	quest.6E1A367CBE6E99F7.title: "§bСкладская связь"
+	quest.6EDA78B830631648.quest_desc: [
+		"• §aTectonic + Terralith + Geophilic + [Let's Do] BloomingNature + Serene Shrubbery + Grassier Grass§r — горы, биомы и богатая флора."
+		"• §6Spelunkery + Immersive Weathering + Cozy Campfires§r — глубокие пещеры, эрозия и уют у костра."
+		"• §cIncendium§r (Незер), §5Nullscape§r (Край), §3Deeper and Darker§r (Otherside)."
+		"• §eYUNG's Better§r, §eCTOV§r, §eDungeons & Taverns§r, §eStructory + Structory: Towers§r, §eHopo Better Ruined Portals & Underwater Ruins§r, §eWandering Ribbit§r, §eTraveler's Titles§r."
+		"• §bAmbientSounds 6§r, §bSound Physics§r, §bSubtle Effects§r, §bParticle Rain§r, §bRyoamicLights§r."
+	]
+	quest.6EDA78B830631648.quest_subtitle: "§7Генерация, пещеры, структуры и звук"
+	quest.6EDA78B830631648.title: "§aМоды: Мир и Атмосфера"
+	quest.6EFDF37068BAD630.quest_desc: ["Повесьте §6Доску объявлений§r на базе для заметок и карт, а §eКолчан (Quiver)§r хранит разные типы стрел и открывается по §bAlt+Q§r!"]
+	quest.6EFDF37068BAD630.quest_subtitle: "§7Полезности Supplementaries"
+	quest.6EFDF37068BAD630.title: "§6Доска объявлений и Колчан"
+	quest.6F181D378379794C.quest_desc: ["Скрафтите §dSigil of Socketing§r и примените его на столе кузнеца, чтобы добавить дополнительное гнездо под самоцвет!"]
+	quest.6F181D378379794C.quest_subtitle: "§7Больше слотов под камни"
+	quest.6F181D378379794C.title: "§dПечать гнёзд"
+	quest.6F3930FDDBFCB5D6.quest_desc: ["Прикрепите §6Packager§r к Item Vault (или контроллеру Sophisticated Storage), чтобы упаковывать и распаковывать посылки с адресами!"]
+	quest.6F3930FDDBFCB5D6.quest_subtitle: "§7Почтовая система посылок"
+	quest.6F3930FDDBFCB5D6.title: "§6Упаковщик (Create 6.0)"
+	quest.6F75C15632500573.quest_desc: ["Установите §eStack Upgrade Tier 1§r (и выше) в сундук или бочку, чтобы увеличить максимальный размер стака в разы!"]
+	quest.6F75C15632500573.quest_subtitle: "§7Храните тысячи в одном слоте"
+	quest.6F75C15632500573.title: "§eУвеличение стаков"
+	quest.709BC900EFF8935F.quest_desc: ["Призовите Игниса на Пылающей Арене с помощью Пылающего пепла. Дропает §6Слитки Игнития§r!"]
+	quest.709BC900EFF8935F.quest_subtitle: "§7Burning Arena (Незер • Flame Eye)"
+	quest.709BC900EFF8935F.title: "§6Игнис"
+	quest.70A47761616B4003.quest_desc: ["Прикрепите паруса к §fПодшипнику ветряной мельницы§r, чтобы получить мощный и компактный источник энергии без воды."]
+	quest.70A47761616B4003.quest_subtitle: "§7Чистая энергия ветра"
+	quest.70A47761616B4003.title: "§fВетряная мельница"
+	quest.70D2196A82DCFC02.quest_desc: ["Примените латунный слиток к обтёсанному бревну, чтобы получить §6Латунный корпус§r. Впереди — поезда, дробилки и логистика §bCreate 6.0§r!"]
+	quest.70D2196A82DCFC02.quest_subtitle: "§7Умные механизмы"
+	quest.70D2196A82DCFC02.title: "§6Латунная эпоха"
+	quest.70FDEAAA01A4F8D9.quest_desc: ["Улучшите чернила до §bРедкой (Rare)§r ступени для сильных боевых и защитных свитков."]
+	quest.70FDEAAA01A4F8D9.quest_subtitle: "§7Серьёзная магия"
+	quest.70FDEAAA01A4F8D9.title: "§bРедкие чернила"
+	quest.714338FB315819B3.quest_desc: ["Объединяйте два одинаковых свитка для повышения уровня чар и §dнасыщайте мечи заклинаниями§r!"]
+	quest.714338FB315819B3.quest_subtitle: "§7Апгрейд свитков и оружия"
+	quest.714338FB315819B3.title: "§dАрканическая наковальня"
+	quest.721028E6704DE090.quest_desc: ["Поставьте §5Алхимический котёл§r над костром и налейте воду. Бросайте лишние свитки, чтобы растворить их в чернила, и повышайте их редкость!"]
+	quest.721028E6704DE090.quest_subtitle: "§7Переработка свитков в чернила"
+	quest.721028E6704DE090.title: "§5Алхимический котёл"
+	quest.72EF8076B9548093.quest_desc: ["Создайте §5Стол оккультиста§r и §3Стол океанографа§r — эти жители торгуют редкими океанскими и мистическими сокровищами!"]
+	quest.72EF8076B9548093.quest_subtitle: "§7Оккультист и Океанограф"
+	quest.72EF8076B9548093.title: "§dТайные профессии VillagersPlus"
+	quest.730AAEC340D27177.quest_desc: ["Соберите §bSoul Render§r из слитков Курсия — сокрушительное проклятое оружие с призывом призрачных алебард!"]
+	quest.730AAEC340D27177.quest_subtitle: "§7Алебарда Душ Маледиктуса"
+	quest.730AAEC340D27177.title: "§bТрофей: Soul Render"
+	quest.734D1554224490EE.quest_desc: ["Держите §6Посох Седобородого (Graybeard Staff)§r в руке во время каста, чтобы значительно усилить силу магии и сократить время перезарядки!"]
+	quest.734D1554224490EE.quest_subtitle: "§7Усилитель заклинаний"
+	quest.734D1554224490EE.title: "§6Магический посох"
+	quest.745D39F847D4E380.quest_desc: [
+		"§6Очки Абсолютной Ауры§r продаются в магазине Бати за §e10 Монет Власти + 1 Незеритовый слиток§r."
+		""
+		"Открывают §b6-секторное колесо способностей§r на §eMouse4§r (удержание — выбор, нажатие — активация):"
+		"• §cЛазерный взгляд§r — мощный прожигающий луч"
+		"• §8Теневой дым§r — полная невидимость + сброс агра боссов"
+		"• §bЗамедление времени§r — контроль темпа боя"
+		"• §eГромовой удар§r — сокрушительный разряд по области"
+		"• §7Рывок в дым§r — мгновенное смещение"
+		"• §6Воля Бати§r — сокрушительная аура Хранителя Эха"
+	]
+	quest.745D39F847D4E380.quest_subtitle: "§76-секторное колесо способностей (Mouse4)"
+	quest.745D39F847D4E380.title: "§6Очки Абсолютной Ауры"
+	quest.775D7D425A976988.quest_desc: ["Механический титан в подземной Древней Фабрике. Активируется Звездой Незера — берегитесь его лазера!"]
+	quest.775D7D425A976988.quest_subtitle: "§7Ancient Factory (Mech Eye)"
+	quest.775D7D425A976988.title: "§7Предвестник"
+	quest.78F0083FA2E7C0C5.quest_desc: [
+		"Рейды и караваны разбойников стали гораздо опаснее: вас ждут §5Инквизиторы, Призыватели (Invoker), Огневики и Алхимики§r!"
+		"Добудьте §dСвященный самоцвет (Hallowed Gem)§r в бою с элитными иллагерами."
+	]
+	quest.78F0083FA2E7C0C5.quest_subtitle: "§7Illager Invasion и Pillager Caravans"
+	quest.78F0083FA2E7C0C5.title: "§5Вторжение Иллагеров"
+	quest.7BC8EA05086F6412.quest_desc: [
+		"За этим миром присматривает §5Батя — Хранитель Эха и Праотец Мира§r, страж «Отголосков Царства»."
+		""
+		"§6Очки Бати:§r выдаются в начале игры, надеваются в слот головы / Curios и открывают команду §b/batya summon§r §aбез читов§r (КД 15 мин) — можно вызвать Батю поговорить, открыть магазин или получить короткую эффектную поддержку в бою (20 сек)."
+		""
+		"§eМонеты Власти (где добыть):§r"
+		"• §cИссушитель и Дракон Края§r — 3–4 шт."
+		"• §6Боссы Cataclysm / Mowzie's Mobs / Варден / Dead King§r — 2–3 шт."
+		"• §dМимики§r — 1 шт., редко с Вызывателей и сильных мобов."
+		"• §bРедкие сундуки данжей и структур§r (~8%) и §aбонус за квесты в главе «Боссы»§r!"
+	]
+	quest.7BC8EA05086F6412.quest_subtitle: "§7Очки Бати, /batya summon и Монеты Власти"
+	quest.7BC8EA05086F6412.title: "§5Батя — Хранитель Эха и Праотец Мира"
+	quest.7CAE7557755115B8.quest_desc: ["Добудьте с §dПризывателя§r в лесном особняке или во время рейда на деревню."]
+	quest.7CAE7557755115B8.quest_subtitle: "§7Призыватели (Evoker)"
+	quest.7CAE7557755115B8.title: "§dМагическое Око"
+	quest.7CE9568198AA3EE8.quest_desc: ["Протяните §eЦепные конвейеры§r под потолком и поставьте §aPackage Frogport§r — посылки сами долетят по нужным адресам!"]
+	quest.7CE9568198AA3EE8.quest_subtitle: "§7Доставка посылок по воздуху"
+	quest.7CE9568198AA3EE8.title: "§aЛягушкопорт и Конвейер"
+	quest.7E87934A125F9370.quest_desc: ["§fЖелезная книга§r вмещает больше заклинаний и подходит для уверенных боёв в подземельях."]
+	quest.7E87934A125F9370.quest_subtitle: "§7Расширение арсенала"
+	quest.7E87934A125F9370.title: "§fЖелезная книга заклинаний"
+	quest.7F7E912A6A10FB1C.quest_desc: ["Мир полон новых диких животных из §aNaturalist§r: олени, медведи, светлячки, бабочки, аллигаторы, слоны, львы и жирафы — у каждого своя экосистема и повадки!"]
+	quest.7F7E912A6A10FB1C.quest_subtitle: "§7Медведи, олени, птицы и саванна"
+	quest.7F7E912A6A10FB1C.title: "§aЖивая природа Naturalist"
+	quest.7F89BC63DB8E5E8B.quest_desc: ["§eМеханическая пила§r рубит деревья целиком и обрабатывает древесину, а §eБур§r копает тоннели и генераторы булыжника!"]
+	quest.7F89BC63DB8E5E8B.quest_subtitle: "§7Автоматические фермы и буровые"
+	quest.7F89BC63DB8E5E8B.title: "§eПила и Бур"
+	reward_table.3F2339AF3EB835C4.title: "§bСундук Искателя"
+	reward_table.650E35C72E59EFA2.title: "§6Сокровищница Титанов"
+	reward_table.77E4C8F8625A36DB.title: "§aСнаряжение путника"
+	task.113456AB1DD5FDC2.title: "Отлично!"
+	task.15F2AF23BFEBEAEE.title: "Ознакомлен"
+	task.1F6438C60506B743.title: "Понятно!"
+	task.2494BC9DCFB73E24.title: "Запомнил!"
+	task.2552537FA3B2B35F.title: "В путь!"
+	task.2964B32E65C97B28.title: "Ознакомлен"
+	task.37F8BC412ECFC184.title: "Принял к сведению!"
+	task.406AA9653DB3EA42.title: "Принять вызов Титанов!"
+	task.44359B3973615A44.title: "Буду начеку!"
+	task.4A86DF72B97AD37D.title: "Начать сбор Очей"
+	task.4E13A696D88A8C34.title: "Буду иметь в виду"
+	task.4E99DE6CABE694BB.title: "Защитим деревню!"
+	task.5227736D5F4C9B3D.title: "Принять"
+	task.56ECE41EB4AD7340.title: "Начать путешествие!"
+	task.584DF2D748300FC4.title: "Понял, Хранитель!"
+	task.5C933605B1D06F3B.title: "Ознакомлен"
+	task.6069FB0AF5C588E8.title: "Запомнил!"
+	task.6C2346AD6E7B69D9.title: "Ознакомлен"
+	task.6D0BBCDF71A85D88.title: "Исследовать природу"
+	task.72152B761E229DB9.title: "Ознакомлен"
+	task.73465925ED956C59.title: "Принять корону Повелителя"
+	task.799D3A621F6AF17E.title: "Отправляюсь на поиски!"
+	task.7DAA82FA0F4B406C.title: "Открыть путь силы"
+}

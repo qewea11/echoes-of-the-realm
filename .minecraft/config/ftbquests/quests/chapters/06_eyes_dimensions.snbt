@@ -1,0 +1,535 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "06_eyes_dimensions"
+	group: "610B0494E1ADCA8A"
+	icon: {
+		id: "endrem:old_eye"
+	}
+	id: "421FB64890CC7E53"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "endrem:ancient_portal_frame"
+			}
+			id: "2411E40417E43A59"
+			rewards: [
+				{
+					id: "2A51A799CEA1D855"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "3E51AC2EA6FCF2E5"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.75d
+			tasks: [{
+				id: "4A86DF72B97AD37D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "6257BD2934418288"
+			rewards: [
+				{
+					id: "6B9E7FA0FC31B693"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2DAD449A7EA02F79"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "185749DDFCDFF53E"
+				item: { count: 1, id: "endrem:old_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "381A623A3F4B5A2A"
+			rewards: [
+				{
+					id: "2E6BF97935F4F711"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4AA6C3984F761042"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1B7098997E3749EE"
+				item: { count: 1, id: "endrem:lost_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.46d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "2D5515A4CDC99829"
+			rewards: [
+				{
+					id: "25CF8F4D31B44C5A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4AB40EAC9BE52E2F"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "45C14DF294604A72"
+				item: { count: 1, id: "endrem:cold_eye" }
+				type: "item"
+			}]
+			x: 3.46d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "348A443CDEF6BA22"
+			rewards: [
+				{
+					id: "2BB1D6DBF9F06D4E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "16E8070755C951EC"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "115C6B4884011EC3"
+				item: { count: 1, id: "endrem:black_eye" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "5E9DA1D0845F5708"
+			rewards: [
+				{
+					id: "708B08C4F18DE701"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "29B111B4AD9AF30E"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "64686A11DF343429"
+				item: { count: 1, id: "endrem:nether_eye" }
+				type: "item"
+			}]
+			x: 3.46d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "381DA376B2E49DE2"
+			rewards: [
+				{
+					id: "130CC01AD7E0E12B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "23CEDD09AD0D4B1B"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "645D60BDAC79395B"
+				item: { count: 1, id: "endrem:wither_eye" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.46d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "7CAE7557755115B8"
+			rewards: [
+				{
+					id: "58095CBB346D3322"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "696DCF6DC41B0DD5"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "4444F038489B98FA"
+				item: { count: 1, id: "endrem:magical_eye" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "64E23534E8096E7B"
+			rewards: [
+				{
+					id: "243CFEB9BF8FA49E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1A7331CBAE3F0E94"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1EA2494D41C77A6E"
+				item: { count: 1, id: "endrem:corrupted_eye" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.46d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "61DA40FF8ED1A3CD"
+			rewards: [
+				{
+					id: "717CBD2B48B77729"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3539BF7353A9E3A1"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "64B18057AD38B490"
+				item: { count: 1, id: "endrem:guardian_eye" }
+				type: "item"
+			}]
+			x: -3.46d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "5B70F3F49B572DBC"
+			rewards: [
+				{
+					id: "1BEB74D0C5637B3A"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7A8A13A589DB5C0D"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1084C1A0AC45493B"
+				item: { count: 1, id: "endrem:witch_eye" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "4A25D6751EC12AC0"
+			rewards: [
+				{
+					id: "3C4418AC0BEED8C5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1E7C1119B37C1F8B"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "507C88CBCDC5B1CF"
+				item: { count: 1, id: "endrem:cursed_eye" }
+				type: "item"
+			}]
+			x: -3.46d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			id: "42C6A0F79F0C0D1A"
+			rewards: [
+				{
+					id: "1F450F9403BD9D51"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "4918AB0EB6BC62EA"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			tasks: [{
+				id: "1653512ACAC56E7D"
+				item: { count: 1, id: "endrem:undead_eye" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.46d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			icon: {
+				id: "endrem:exotic_eye"
+			}
+			id: "202E3552F4A2F677"
+			rewards: [{
+				id: "73EBAD8A99F22E51"
+				type: "xp"
+				xp: 60
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "4E13A696D88A8C34"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 6.2d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "2C1551575E5327DC"
+			rewards: [
+				{
+					id: "2D6BB3196307C92E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "799869F9528AE6DF"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "589226E88CDBB4D5"
+				type: "dimension"
+			}]
+			x: -7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2C1551575E5327DC"]
+			id: "6C9D2ECA57079FB6"
+			rewards: [
+				{
+					id: "4D8A22D7E2739BB6"
+					type: "xp"
+					xp: 320
+				}
+				{
+					count: 4
+					id: "3B0C00FA00DC814F"
+					item: {
+						count: 1
+						id: "minecraft:echo_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "1DB5233F3CE7DC05"
+				item: { count: 1, id: "deeperdarker:heart_of_the_deep" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C9D2ECA57079FB6"]
+			icon: {
+				id: "deeperdarker:warden_carapace"
+			}
+			id: "4E7DFCBFBB3C4C6F"
+			rewards: [
+				{
+					id: "13919758E454DDB3"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "22BA23046270C205"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				dimension: "deeperdarker:otherside"
+				id: "2E38969EA1E2C302"
+				type: "dimension"
+			}]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2411E40417E43A59"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "650FAC734264CD1E"
+			rewards: [
+				{
+					id: "7BF703CED40CC5A5"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "1E7C07F938EAA3A5"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.45d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "51C87EA6708D931C"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["650FAC734264CD1E"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "65F57590CC26FECD"
+			rewards: [
+				{
+					id: "2236EE697D8458DD"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "7E41DACF53BAC116"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.6d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "1C1B5E74F936F94E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["65F57590CC26FECD"]
+			id: "3979B98B6CE4A9DF"
+			rewards: [
+				{
+					id: "162A5D23D502BCAB"
+					type: "xp"
+					xp: 350
+				}
+				{
+					count: 32
+					id: "58AB9E4B5446C3B1"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "3B6BE9D296D823FF"
+				item: { count: 1, id: "minecraft:elytra" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.25d
+		}
+	]
+}

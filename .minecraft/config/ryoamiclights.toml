@@ -1,0 +1,197 @@
+[light_sources]
+	water_sensitive_check = true
+	self = true
+	block_entities = true
+	entities = true
+
+			[light_sources.settings.entities.minecraft]
+				axolotl = true
+				bee = true
+				arrow = true
+				cow = true
+				pig = true
+				allay = true
+				skeleton = true
+				bat = true
+				frog = true
+				husk = true
+				armadillo = true
+				camel = true
+				rabbit = true
+				silverfish = true
+				armor_stand = true
+				drowned = true
+				experience_orb = true
+				dolphin = true
+				item = true
+				stray = true
+				turtle = true
+				salmon = true
+				wandering_trader = true
+				item_frame = true
+				vindicator = true
+				horse = true
+				glow_squid = true
+				glow_item_frame = true
+				squid = true
+				creeper = true
+				lightning_bolt = true
+				enderman = true
+				chicken = true
+				ravager = true
+				trader_llama = true
+				donkey = true
+				bogged = true
+				evoker_fangs = true
+				fox = true
+				tropical_fish = true
+				slime = true
+				pillager = true
+				iron_golem = true
+				cat = true
+				zombie = true
+				guardian = true
+				sheep = true
+				player = true
+				wolf = true
+				villager = true
+				zombie_villager = true
+				tnt_minecart = true
+				elder_guardian = true
+				hopper_minecart = true
+				painting = true
+				cave_spider = true
+				cod = true
+				witch = true
+				spider = true
+
+			[light_sources.settings.entities.irons_spellbooks]
+				pyromancer = true
+				summoned_zombie = true
+				apothecarist = true
+				magic_missile = true
+				guiding_bolt = true
+				necromancer = true
+				archevoker = true
+				cryomancer = true
+				wisp = true
+				priest = true
+				summoned_skeleton = true
+				icicle = true
+
+			[light_sources.settings.entities.mowziesmobs]
+				frozen_controller = true
+				umvuthi = true
+				ice_ball = true
+				ice_breath = true
+				umvuthana = true
+				frostmaw = true
+				grottol = true
+				ferrous_wroughtnaut = true
+				camera_shake = true
+
+			[light_sources.settings.entities.endermanoverhaul]
+				savanna_enderman = true
+				swamp_enderman = true
+				cave_enderman = true
+				badlands_enderman = true
+
+			[light_sources.settings.entities.wandering_ribbit]
+				wandering_ribbit = true
+
+			[light_sources.settings.entities.shadesbro]
+				shades_bro = true
+
+			[light_sources.settings.entities.guardvillagers]
+				guard = true
+
+			[light_sources.settings.entities.creeperoverhaul]
+				swamp_creeper = true
+				snowy_creeper = true
+				badlands_creeper = true
+				desert_creeper = true
+				dripstone_creeper = true
+				cave_creeper = true
+				beach_creeper = true
+				savannah_creeper = true
+				hills_creeper = true
+				birch_creeper = true
+
+			[light_sources.settings.entities.lootr]
+				lootr_minecart = true
+				item_frame = true
+
+			[light_sources.settings.entities.naturalist]
+				deer = true
+				dirt_trail = true
+				snail = true
+				alligator = true
+				jellyfish = true
+				ostrich = true
+				snake = true
+				catfish = true
+				boar = true
+				dragonfly = true
+				anglerfish = true
+				tortoise = true
+				whale = true
+				butterfly = true
+				duck = true
+				bird = true
+				bear = true
+				starfish = true
+				lizard = true
+				black_bear = true
+				firefly = true
+				rat = true
+				piranha = true
+				blobfish = true
+				ant = true
+				mole = true
+				komodo_dragon = true
+				ray = true
+				tiger = true
+				bass = true
+				hedgehog = true
+				desert_scorpion = true
+				turkey = true
+				clam = true
+				crab = true
+
+			[light_sources.settings.entities.ribbits]
+				ribbit = true
+
+			[light_sources.settings.entities.cataclysm]
+				lionfish = true
+				koboleton = true
+				deepling = true
+				royal_draugr = true
+				aptrgangr = true
+				draugr = true
+				deepling_brute = true
+				the_harbinger = true
+				elite_draugr = true
+				deepling_angler = true
+				the_watcher = true
+				the_prowler = true
+
+			[light_sources.settings.entities.supplementaries]
+				cannon_boat = true
+				plunderer = true
+
+			[light_sources.settings.entities.golemoverhaul]
+				hay_golem = true
+				barrel_golem = true
+				terracotta_golem = true
+				coal_golem = true
+				honey_golem = true
+				slime_golem = true
+
+			[light_sources.settings.entities.bloomingnature]
+				wandering_gardener = true
+
+			[light_sources.settings.entities.corpse]
+				corpse = true
+
+			[light_sources.settings.entities.artifacts]
+				mimic = true

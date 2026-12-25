@@ -1,0 +1,101 @@
+{
+	icon: {
+		id: "minecraft:chest"
+	}
+	id: "77E4C8F8625A36DB"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 16
+			id: "169900E6D6D689F6"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 8
+			id: "4ABDDDAC8A8F48EB"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			weight: 15.0f
+		}
+		{
+			count: 4
+			id: "195B699F49370A8D"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "59207AD09BA10982"
+			item: {
+				count: 1
+				id: "farmersdelight:beef_stew"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 4
+			id: "5586323084121CBD"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "2213D5DCB233AE00"
+			item: {
+				count: 1
+				id: "waystones:warp_scroll"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 12
+			id: "439E2338192A1B23"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "662B5FFD480F6BEE"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 6
+			id: "21265E6C530B2247"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "53433979C71F3BF9"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			weight: 8.0f
+		}
+	]
+	use_title: true
+}

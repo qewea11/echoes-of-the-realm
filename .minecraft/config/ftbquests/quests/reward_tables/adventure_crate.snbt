@@ -1,0 +1,100 @@
+{
+	icon: {
+		id: "minecraft:ender_chest"
+	}
+	id: "3F2339AF3EB835C4"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 4
+			id: "290D8FD41605A980"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 6
+			id: "2F16D312F7C21E93"
+			item: {
+				count: 1
+				id: "apotheosis:gem_dust"
+			}
+			weight: 12.0f
+		}
+		{
+			count: 2
+			id: "4411FE2894356228"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_socketing"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "7D59E3F5AC0CD3C5"
+			item: {
+				count: 1
+				id: "irons_spellbooks:rare_ink"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "17310373FB5C0CD2"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "622B33481B6E7459"
+			item: {
+				count: 1
+				id: "apothic_enchanting:scrap_tome"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 3
+			id: "29501A76A3BF6831"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "1896BF3B3F089BA9"
+			item: {
+				count: 1
+				id: "minecraft:blaze_rod"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "21650FBE961F7896"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "4F969FBD632289B9"
+			item: {
+				count: 1
+				id: "irons_spellbooks:epic_ink"
+			}
+			weight: 6.0f
+		}
+	]
+	use_title: true
+}

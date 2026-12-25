@@ -1,0 +1,236 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "00_guide"
+	group: "7F78B60C8348DC02"
+	icon: {
+		id: "minecraft:knowledge_book"
+	}
+	id: "586C78AF9B9A9D9E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "1C1B610DB6532C28"
+			rewards: [
+				{
+					id: "319D46D66CE00A11"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2F0407D97A11E394"
+					table_id: 8639250954330978011L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "56ECE41EB4AD7340"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C1B610DB6532C28"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "32A977E3B8769969"
+			rewards: [{
+				id: "6656C3EAC8B03439"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "heart"
+			size: 1.25d
+			tasks: [{
+				id: "1F6438C60506B743"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1C1B610DB6532C28"]
+			icon: {
+				id: "shadesbro:batya_shades"
+			}
+			id: "7BC8EA05086F6412"
+			rewards: [{
+				id: "5C24B12FDD675EA5"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				id: "584DF2D748300FC4"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.8d
+		}
+		{
+			dependencies: ["7BC8EA05086F6412"]
+			icon: {
+				id: "shadesbro:aura_shades"
+			}
+			id: "745D39F847D4E380"
+			rewards: [{
+				id: "5C9FA5ADAEB97C22"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "37F8BC412ECFC184"
+				type: "checkmark"
+			}]
+			x: 5.0d
+			y: -1.8d
+		}
+		{
+			dependencies: ["1C1B610DB6532C28"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "2FE5D10D90B6D3A8"
+			rewards: [{
+				id: "6694C410ADEE8E2D"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "2494BC9DCFB73E24"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.8d
+		}
+		{
+			dependencies: ["1C1B610DB6532C28"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "43CCCBC852BDA562"
+			rewards: [{
+				id: "2520956C74E3CCFF"
+				type: "xp"
+				xp: 15
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "6069FB0AF5C588E8"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.8d
+		}
+		{
+			dependencies: ["2FE5D10D90B6D3A8"]
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "6EDA78B830631648"
+			rewards: [{
+				id: "33E08F35BA8233A2"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "15F2AF23BFEBEAEE"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["2FE5D10D90B6D3A8"]
+			icon: {
+				id: "endrem:old_eye"
+			}
+			id: "672B96F2832AFBE3"
+			rewards: [{
+				id: "2A0D547B3F8EAD22"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "2964B32E65C97B28"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["2FE5D10D90B6D3A8"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "47F53F1ECCD069DD"
+			rewards: [{
+				id: "1B31829F1E1E9AFA"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "5C933605B1D06F3B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["43CCCBC852BDA562"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "55358CCF8C0798A4"
+			rewards: [{
+				id: "7E374D1A66E42A4C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "6C2346AD6E7B69D9"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 3.8d
+		}
+		{
+			dependencies: ["43CCCBC852BDA562"]
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "2FFAE21772CE1CAF"
+			rewards: [{
+				id: "590EC4B24DA4E42B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "72152B761E229DB9"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 3.8d
+		}
+	]
+}

@@ -1,0 +1,70 @@
+[general]
+	#Master switch for this mod's subfolder scanning.
+	#When set to false, mods placed in subfolders of /mods are ignored completely and the
+	#game behaves exactly like vanilla NeoForge (only the top level of /mods is scanned).
+	#Example: if you suspect a crash is caused by one of several mods organized into
+	#subfolders, you can set this to false to temporarily rule all of them out at once,
+	#without physically moving any files.
+	#Takes effect on the next restart, not the current session.
+	enabled = true
+	#The suffix (case-insensitive) that marks a subfolder - and everything nested inside
+	#it, including its own subfolders - as disabled, the same way a single mod jar is
+	#disabled by renaming it to end in ".disabled".
+	#Example: with the default value ".disabled", a folder named "perf-mods.disabled"
+	#is skipped entirely, along with every jar and every nested subfolder inside it.
+	#Must not be blank. Changing this only changes which folders are treated as disabled -
+	#it does not rename any folders for you.
+	#Takes effect on the next restart, not the current session.
+	disabledFolderSuffix = ".disabled"
+	#The maximum number of subfolder levels below /mods this mod will descend into before
+	#it stops recursing further, as a safety net against extremely deep or accidentally
+	#recursive folder structures.
+	#Example: with the default value of 32, "mods/a/b/c/..." 32 folders deep is still
+	#scanned in full, but a 33rd level and anything below it is not.
+	#This is separate from, and in addition to, this mod's built-in protection against
+	#symlink/junction loops (which is not configurable, since it detects an actual loop
+	#rather than applying a depth limit). Most setups will never come close to this limit;
+	#only lower it if you have a specific reason to bound the scan more tightly.
+	#Takes effect on the next restart, not the current session.
+	# Default: 32
+	# Range: 1 ~ 256
+	maxScanDepth = 32
+
+[logging]
+	#Whether to log one line per subfolder as it is scanned (for example "[mod scan]
+	#Scanning mods subfolder: performance (3 jar files found)"), in addition to the single
+	#summary line logged once scanning finishes.
+	#Turning this off still logs the summary and every warning/error - it only quiets the
+	#per-subfolder detail lines, which is mainly useful for modpacks with a very large
+	#number of subfolders.
+	#Takes effect on the next restart, not the current session.
+	logIndividualSubfolders = true
+	#Whether subfolders that don't contain any jar files (yet) are logged at INFO level.
+	#When set to false (the default), empty subfolders are still logged, but only at DEBUG
+	#level, so they don't clutter the normal log output.
+	#Example: enable this if you want to see every empty subfolder in latest.log without
+	#having to raise your overall logging level just for that.
+	#Takes effect on the next restart, not the current session.
+	logEmptySubfolders = false
+	#Whether to log a warning when the same jar filename (case-insensitive) is found in more
+	#than one subfolder, which usually indicates the same mod was accidentally installed
+	#twice.
+	#Example: disable this if you intentionally keep multiple versions of a mod in different
+	#subfolders (to quickly swap between them, for instance) and don't want the warning.
+	#This only affects logging - NeoForge's own duplicate-mod handling still applies to
+	#those jars regardless of this setting.
+	#Takes effect on the next restart, not the current session.
+	warnOnDuplicateJarNames = true
+
+[sinytraConnector]
+	#Whether this mod relays every subfolder it finds to Sinytra Connector's own
+	#'connector.additionalModLocations' system property, so that Fabric mods placed in
+	#subfolders are found by Connector too (Connector's own scan only looks at the top
+	#level of /mods, and cannot see subfolders on its own).
+	#This has no effect if Sinytra Connector isn't installed, because no other mod
+	#reads this property.
+	#Example: set this to false if you use Sinytra Connector but specifically want it to
+	#keep ignoring subfolders, for instance because you intentionally rely on Connector
+	#never seeing certain Fabric mods you've placed in one.
+	#Takes effect on the next restart, not the current session.
+	enableConnectorIntegration = true

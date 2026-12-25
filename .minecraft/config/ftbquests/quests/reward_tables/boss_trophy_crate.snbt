@@ -1,0 +1,96 @@
+{
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "650E35C72E59EFA2"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 2
+			id: "5009CB9D9A51AB64"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			id: "25F1FFE235F537D5"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "752479D619EB43DE"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "20B7359DBB953135"
+			item: {
+				count: 1
+				id: "irons_spellbooks:legendary_ink"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "4B7BF8CCEC934E87"
+			item: {
+				count: 1
+				id: "apotheosis:sigil_of_enhancement"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "21CC886BE33EB9D8"
+			item: {
+				count: 1
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "262EC38F64F9B300"
+			item: {
+				count: 1
+				id: "cataclysm:ignitium_ingot"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "27F9050B64271ABF"
+			item: {
+				count: 1
+				id: "cataclysm:cursium_ingot"
+			}
+			weight: 6.0f
+		}
+		{
+			id: "7F1BAC37FF16FBE3"
+			item: {
+				count: 1
+				id: "minecraft:nether_star"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 6
+			id: "71A7C9A96B1ED9BE"
+			item: {
+				count: 1
+				id: "minecraft:shulker_shell"
+			}
+			weight: 10.0f
+		}
+	]
+	use_title: true
+}

@@ -1,0 +1,847 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "07_bosses"
+	group: "610B0494E1ADCA8A"
+	icon: {
+		id: "cataclysm:the_incinerator"
+	}
+	id: "341C7C7B5C467458"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "2F9D58D23FAC4D63"
+			rewards: [
+				{
+					id: "2EFFE1CDB1DBFF70"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "5D94E7F868110C7D"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "406AA9653DB3EA42"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			id: "78F0083FA2E7C0C5"
+			rewards: [
+				{
+					id: "2268E2E0486A4C4C"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "349EF0DAD8711212"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					id: "48DCF33EE0E9FBC9"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [{
+				id: "149EBA7A4B1E2907"
+				item: { count: 1, id: "illagerinvasion:hallowed_gem" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.2d
+		}
+		{
+			dependencies: ["78F0083FA2E7C0C5"]
+			id: "29F19FE0CD9F5AE1"
+			rewards: [
+				{
+					id: "771C14635B2F59A0"
+					type: "xp"
+					xp: 340
+				}
+				{
+					id: "1EC7C9A67D2B2941"
+					item: {
+						count: 1
+						id: "illagerinvasion:hallowed_gem"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "405DFD4AAC5B09D3"
+				item: { count: 1, id: "illagerinvasion:imbuing_table" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.2d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "4441BB0DDAF47E1C"
+			rewards: [
+				{
+					id: "4E32332D9354F3C4"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "57A013C381592930"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "211CAE7F98AFB732"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "1F1E31B30757C146"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "682F4CEA996A17CC"
+			rewards: [
+				{
+					id: "5AE994CA7C4D27E3"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "58D27E2D23DA1AD4"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "2BCF69183D264D53"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "424A6827631E323D"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "2771EEA7B5B00D25"
+			rewards: [
+				{
+					id: "6E3E60B99DC1788D"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1C999A25BB326A33"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "53F5D2A9C953937B"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "6338E429CA0D17BD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				components: {
+					"irons_spellbooks:affinity_data": {
+						bonuses: {
+							"irons_spellbooks:raise_dead": 2
+						}
+					}
+					"irons_spellbooks:spell_container": {
+						data: [
+							{
+								id: "irons_spellbooks:blood_slash"
+								index: 0
+								level: 5
+								locked: 1b
+							}
+							{
+								id: "irons_spellbooks:blood_step"
+								index: 1
+								level: 5
+								locked: 1b
+							}
+							{
+								id: "irons_spellbooks:ray_of_siphoning"
+								index: 2
+								level: 5
+								locked: 1b
+							}
+							{
+								id: "irons_spellbooks:blaze_storm"
+								index: 3
+								level: 5
+								locked: 1b
+							}
+						]
+						maxSpells: 10
+						mustEquip: 1b
+						spellWheel: 1b
+					}
+				}
+				id: "irons_spellbooks:necronomicon_spell_book"
+			}
+			id: "242BF4A3F0525541"
+			rewards: [
+				{
+					id: "5040C693732A5B9E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "358401028AAF98B0"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "4CDFF85FCCCAE63B"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.4d
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				id: "48A83E00DEAE19CB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "mowziesmobs:wrought_helmet"
+			}
+			id: "6D52BBA00240D456"
+			rewards: [
+				{
+					id: "4101BC9CFF09441C"
+					type: "xp"
+					xp: 280
+				}
+				{
+					id: "14CBAA32448E159E"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					id: "2559E218812733DC"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [{
+				entity: "mowziesmobs:ferrous_wroughtnaut"
+				id: "18A75E44E5ED25F7"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "6E1254D7C4102F64"
+			rewards: [
+				{
+					id: "6D423441DAEE9A41"
+					type: "xp"
+					xp: 320
+				}
+				{
+					id: "1CE5DAF7D29E2CBE"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					id: "62E243E7F6FEDD07"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "2C36B91A95F84BC8"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "4B62EBFE535E0493"
+			rewards: [
+				{
+					id: "14E5114D403C7FE0"
+					type: "xp"
+					xp: 360
+				}
+				{
+					id: "49409DA962B858EE"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					id: "7CF7CA6D57D95D02"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [{
+				entity: "mowziesmobs:umvuthi"
+				id: "67C5B009D961714C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "mowziesmobs:sculptor_staff"
+			}
+			id: "193EE42DAA113E36"
+			rewards: [
+				{
+					id: "3A069ECB4C162E38"
+					type: "xp"
+					xp: 380
+				}
+				{
+					id: "253A33A8249E1F52"
+					table_id: 4549543473408652740L
+					type: "random"
+				}
+				{
+					id: "626156DC75D8D7BD"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.35d
+			tasks: [{
+				entity: "mowziesmobs:sculptor"
+				id: "7503D8B3264C97E8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:infernal_forge"
+			}
+			id: "4ECA0742548C5124"
+			rewards: [
+				{
+					id: "12C5AB1EBEA96AB3"
+					type: "xp"
+					xp: 450
+				}
+				{
+					id: "75926A6FB8D5F1D8"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "1DA871CDC591D3E4"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "1F92B4D7E0F206D2"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "709BC900EFF8935F"
+			rewards: [
+				{
+					id: "60D30FB331787D33"
+					type: "xp"
+					xp: 550
+				}
+				{
+					id: "251F33E589B022BB"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "194F8F41429EECBB"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "20BA02A2BE73C946"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:wither_assault_shoulder_weapon"
+			}
+			id: "775D7D425A976988"
+			rewards: [
+				{
+					id: "7E17EF85ADAC6634"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "20802C1833C608C3"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "7B2A3C3433797049"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "39903FAA7F44D96F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+			}
+			id: "1044EECF0A6F380A"
+			rewards: [
+				{
+					id: "1FFD6362BEDB6B75"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "321C5D50568FCBB2"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "53CE7B77283F17FE"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "19B0FC24554CEA18"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:wrath_of_the_desert"
+			}
+			id: "12FDEE9AC1E6B8C2"
+			rewards: [
+				{
+					id: "135F3A034CD6424E"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "30BE6A2577135BDE"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "3089518D5DBDDAFF"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "76876AAE0D94D3BA"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "4B63750BB30F8B2D"
+			rewards: [
+				{
+					id: "5AAA29B75AD9A3A5"
+					type: "xp"
+					xp: 550
+				}
+				{
+					id: "7753FD0E4BE00473"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "70ECC5DE377AE517"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "369C51D36EAE623A"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:soul_render"
+			}
+			id: "31C975D8AA98C460"
+			rewards: [
+				{
+					id: "14FD67B1A7F1FFB2"
+					type: "xp"
+					xp: 550
+				}
+				{
+					id: "3C35092ACE61F398"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "1FC828E89DDA50C9"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "57A5B1A4677166D3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["2F9D58D23FAC4D63"]
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "552D59D3ADFCA9CE"
+			rewards: [
+				{
+					id: "5A1377E00295DDBF"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "124395E91A10E9D7"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "629B914E1C0415BC"
+					item: {
+						count: 1
+						id: "shadesbro:aura_coin"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "115A613FC6BF8BD9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.5d
+			y: 3.4d
+		}
+		{
+			dependencies: ["709BC900EFF8935F"]
+			id: "2F15ED099DFFB72F"
+			rewards: [
+				{
+					id: "2EFC9CE3FBC490B1"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "421EC620BCB8DB8B"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "67A8651496809992"
+				item: { count: 1, id: "cataclysm:the_incinerator" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.2d
+		}
+		{
+			dependencies: ["31C975D8AA98C460"]
+			id: "730AAEC340D27177"
+			rewards: [
+				{
+					id: "6BDA9800CD2662C8"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "7B0D168B859AC192"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			size: 1.35d
+			tasks: [{
+				id: "1293C40E088E46DD"
+				item: { count: 1, id: "cataclysm:soul_render" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.4d
+		}
+		{
+			dependencies: [
+				"4441BB0DDAF47E1C"
+				"682F4CEA996A17CC"
+				"2771EEA7B5B00D25"
+				"242BF4A3F0525541"
+				"4ECA0742548C5124"
+				"709BC900EFF8935F"
+				"775D7D425A976988"
+				"1044EECF0A6F380A"
+				"12FDEE9AC1E6B8C2"
+				"4B63750BB30F8B2D"
+				"31C975D8AA98C460"
+				"552D59D3ADFCA9CE"
+			]
+			icon: {
+				id: "cataclysm:ignitium_helmet"
+			}
+			id: "2101BC2F31B75C1F"
+			rewards: [
+				{
+					id: "6F3861958C457B8B"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					id: "14907372ECA15FD9"
+					table_id: 7281816777097080738L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "611833680DA17B53"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "73465925ED956C59"
+				type: "checkmark"
+			}]
+			x: 9.5d
+			y: 0.2d
+		}
+	]
+}
