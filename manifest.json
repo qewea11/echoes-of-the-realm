@@ -1,23 +1,23 @@
 {
   "schema": 2,
   "pack_name": "ECHOES OF THE REALM",
-  "version": "v1.3.0",
+  "version": "v1.3.2",
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "repo": "qewea11/echoes-of-the-realm",
   "branch": "main",
-  "generated_at": "2026-12-27T14:17:42+00:00",
+  "generated_at": "2026-12-27T15:29:25+00:00",
   "managed_roots": [
     ".minecraft/mods",
     ".minecraft/resourcepacks",
     ".minecraft/shaderpacks"
   ],
   "stats": {
-    "base_files": 663,
+    "base_files": 679,
     "optional_items": 31,
-    "github_files": 479,
-    "modrinth_base_mb": 502.31,
-    "github_mb": 13.15
+    "github_files": 494,
+    "modrinth_base_mb": 502.3,
+    "github_mb": 13.18
   },
   "files": [
     {
@@ -1064,13 +1064,6 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar"
     },
     {
-      "path": ".minecraft/mods/Utility/removeanvilnevertooexpensive-neoforge-1.21.1-1.21.1-0.1.jar",
-      "sha1": "b4c1fb0abb2f3f710698a60eb08de56eb2322605",
-      "size": 10280,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/Dpr49XzW/versions/Thd3I6WF/removeanvilnevertooexpensive-neoforge-1.21.1-1.21.1-0.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Utility/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
       "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5",
       "size": 381204,
@@ -1358,6 +1351,13 @@
       "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
     },
     {
+      "path": ".minecraft/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt",
+      "sha1": "bf9875538bf04da46882979620175986b8c1b564",
+      "size": 103,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/shaderpacks/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip.txt"
+    },
+    {
       "path": ".minecraft/shaderpacks/Mellow v3.5.1.zip",
       "sha1": "3a0aa9c5b03115ac16d84422151a9353c5c7f198",
       "size": 1973313,
@@ -1366,15 +1366,15 @@
     },
     {
       "path": ".minecraft/shaderpacks/Mellow v3.5.1.zip.txt",
-      "sha1": "a66461f83339b25593f6a12100e04e8fbe9aea31",
-      "size": 96,
+      "sha1": "b1686686f0d146b8b4bc4bdfd5b6d97ae8dbd0a8",
+      "size": 116,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/shaderpacks/Mellow%20v3.5.1.zip.txt"
     },
     {
       "path": "instance.cfg",
-      "sha1": "98443673c30bfc5ff766a163b6d294f4fa674d3c",
-      "size": 2637,
+      "sha1": "289950732ed5f6edf93d8afc7b8ad125db096dbb",
+      "size": 3269,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/instance.cfg"
     },
@@ -1387,8 +1387,8 @@
     },
     {
       "path": ".minecraft/options.txt",
-      "sha1": "55529732e2f0d14412bf362b7f5cc6afa3c6af55",
-      "size": 15705,
+      "sha1": "8ee73251dac48cbab46fc50bb4c271e051051750",
+      "size": 16185,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/options.txt"
     },
@@ -1618,8 +1618,8 @@
     },
     {
       "path": ".minecraft/config/apotheosis/name_generation.cfg",
-      "sha1": "0f2a462cc261c7e31b4dda9adfa464e4efd4e169",
-      "size": 36080,
+      "sha1": "d3293644bf4dc782cea9a67dc62034f6abb7a351",
+      "size": 39364,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/apotheosis/name_generation.cfg"
     },
@@ -1657,6 +1657,20 @@
       "size": 19791,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/artifacts/items.toml"
+    },
+    {
+      "path": ".minecraft/config/astikorcartsredux-client.toml",
+      "sha1": "4f06826fa55ecf8ad06cf67e3019e3cac40547e7",
+      "size": 435,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/astikorcartsredux-client.toml"
+    },
+    {
+      "path": ".minecraft/config/astikorcartsredux-common.toml",
+      "sha1": "6d4460f70bb90bf07136f2e66758b2f71de72f5d",
+      "size": 4042,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/astikorcartsredux-common.toml"
     },
     {
       "path": ".minecraft/config/attributefix/apothic_attributes/armor_pierce.json",
@@ -1811,6 +1825,20 @@
       "size": 383,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/attributefix/apothic_enchanting/max_eterna.json"
+    },
+    {
+      "path": ".minecraft/config/attributefix/aquamirae/depths_fury.json",
+      "sha1": "e2be62e8725b19f943a54092e4f90dd44fc74f4d",
+      "size": 379,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/attributefix/aquamirae/depths_fury.json"
+    },
+    {
+      "path": ".minecraft/config/attributefix/aquamirae/depths_resilience.json",
+      "sha1": "e2be62e8725b19f943a54092e4f90dd44fc74f4d",
+      "size": 379,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/attributefix/aquamirae/depths_resilience.json"
     },
     {
       "path": ".minecraft/config/attributefix/artifacts/generic.attack_burning_duration.json",
@@ -2723,6 +2751,20 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/cristellib/apotheosis/structure_toggle_config.json5"
     },
     {
+      "path": ".minecraft/config/cristellib/aquamirae/structure_placement_config.json5",
+      "sha1": "6783cba2ecb0f57b7c732d1739afb71b647d7a34",
+      "size": 195,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/cristellib/aquamirae/structure_placement_config.json5"
+    },
+    {
+      "path": ".minecraft/config/cristellib/aquamirae/structure_toggle_config.json5",
+      "sha1": "5a5fadf65cee3b0abc9f299bc04b494433ddce92",
+      "size": 303,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/cristellib/aquamirae/structure_toggle_config.json5"
+    },
+    {
       "path": ".minecraft/config/cristellib/auto_config_settings.json5",
       "sha1": "86e80a015389a07a3953d6bc3a00cb7f26e5b5e1",
       "size": 895,
@@ -3150,6 +3192,13 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/deeperdarker-common.toml"
     },
     {
+      "path": ".minecraft/config/draggable_lists.json5",
+      "sha1": "b67607d13e477db8e4650e77d75796e82f815e87",
+      "size": 68,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/draggable_lists.json5"
+    },
+    {
       "path": ".minecraft/config/dungeonconfig/dungeonconfig.json5",
       "sha1": "bea84d597f9727a8644001d7019462fec9e52806",
       "size": 1007,
@@ -3466,71 +3515,71 @@
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapter_groups.snbt",
-      "sha1": "fb1b9516fed86d93d6292e61513cef178deb67be",
-      "size": 128,
+      "sha1": "b2fb5e33e6d18465f2f3bf3d39c66f351d04a950",
+      "size": 113,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapter_groups.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/00_guide.snbt",
-      "sha1": "8d5aa8258c9db6185fce7d63c292fca5b2e4424a",
-      "size": 4590,
+      "sha1": "9594f03e5867c76302b948b578880cae2b83d718",
+      "size": 4382,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/00_guide.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/01_start.snbt",
-      "sha1": "17a4cdb91c3a40b85c0a24658d898753ca758e41",
-      "size": 9737,
+      "sha1": "17b489dc85364f5a21939f238643d9ea5f188d48",
+      "size": 9758,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/01_start.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/02_cozy_world.snbt",
-      "sha1": "2830d86742a6794ae8e90f6c163b3e4d46e5e9f3",
-      "size": 12695,
+      "sha1": "fd57ec74b3ed3c5cd6a7677cd4e3fac780413961",
+      "size": 12826,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/02_cozy_world.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/03_create.snbt",
-      "sha1": "11970c1896468662bc52f2ede9b06f5c08c4bef6",
-      "size": 11818,
+      "sha1": "e8c141f5ca43b8bbd23293bd5c97670bf0f3a23f",
+      "size": 11847,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/03_create.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/04_magic.snbt",
-      "sha1": "75bc8d88a566c785e1896be8eb4aa2d30a8438f5",
-      "size": 8998,
+      "sha1": "cea0f9b1aca21f44fac3992c23d1b7bf7844166d",
+      "size": 10536,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/04_magic.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/05_apotheosis.snbt",
-      "sha1": "4cce7b9ac78223b65bb64d2c71400eb279bd9df4",
-      "size": 8510,
+      "sha1": "4cc6f492543b5849023ffd2860f0ffd70dd98e0f",
+      "size": 8468,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/05_apotheosis.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/06_eyes_dimensions.snbt",
-      "sha1": "25d6a43c390320afb2c0e439d6506e1c2baaee52",
-      "size": 9084,
+      "sha1": "a774097031fc17865e84da25726b3b764bd38306",
+      "size": 8915,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/06_eyes_dimensions.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/07_bosses.snbt",
-      "sha1": "0c0fc4dae26c97a38de62106ff4012136e60daad",
-      "size": 13726,
+      "sha1": "ffc5a90ada47f03aea22924b0042778d503dbfdd",
+      "size": 14624,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/07_bosses.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/data.snbt",
-      "sha1": "7301755eea72dc99eb44d1b34491c3cb2943a47c",
-      "size": 600,
+      "sha1": "4d722ab907039ac3c1e35c72a7994354654b141e",
+      "size": 757,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/data.snbt"
     },
@@ -3550,22 +3599,22 @@
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/adventure_crate.snbt",
-      "sha1": "881d77444ac826f68863ccd104e7d4d02b015a0e",
-      "size": 1307,
+      "sha1": "750e63e375a41c34ac4ac960fa967f2fc3445619",
+      "size": 1375,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/adventure_crate.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/basic_supplies.snbt",
-      "sha1": "953c544487739a1886bd474a654d845425f6e88e",
-      "size": 1288,
+      "sha1": "3ddf57d874adc5b11f020dbb52af83a879b95647",
+      "size": 1358,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/basic_supplies.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/boss_trophy_crate.snbt",
-      "sha1": "e24bbb6748dfaf2798b764229d0489eeabbf1cd2",
-      "size": 1307,
+      "sha1": "236d5dacc16efac98704069aaaf6251b3bf84032",
+      "size": 1367,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/boss_trophy_crate.snbt"
     },
@@ -3661,6 +3710,13 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/immersive_weathering-common.toml"
     },
     {
+      "path": ".minecraft/config/improved_village_placement.json",
+      "sha1": "794041ae692c93b8d7c52605ac8176ec0975ed4c",
+      "size": 132,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/improved_village_placement.json"
+    },
+    {
       "path": ".minecraft/config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json",
       "sha1": "2bedb4d58a778b937dd9da01c50a46af9887709b",
       "size": 1450,
@@ -3676,7 +3732,7 @@
     },
     {
       "path": ".minecraft/config/iris.properties",
-      "sha1": "1aa4a6323c8c7ef30e3519382798766300b1ce43",
+      "sha1": "a150017f67080710eb89ab3a3d4c80b427281f5d",
       "size": 294,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/iris.properties"
@@ -3802,8 +3858,8 @@
     },
     {
       "path": ".minecraft/config/kiwi-client.yaml",
-      "sha1": "31ebff7d8610cfafe48f19050dcc344467a203f3",
-      "size": 496,
+      "sha1": "684ba740243ffbd1137dbb2f7df17da128a87642",
+      "size": 497,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/kiwi-client.yaml"
     },
@@ -3848,6 +3904,13 @@
       "size": 429,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/leavesbegone-server.toml"
+    },
+    {
+      "path": ".minecraft/config/legendarytooltips.toml",
+      "sha1": "498f211be6d074fe1141fe630276516c8515e5e9",
+      "size": 9195,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/legendarytooltips.toml"
     },
     {
       "path": ".minecraft/config/letmedespawn/letmedespawn.json5",
@@ -4074,6 +4137,27 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/nyfsspiders.toml"
     },
     {
+      "path": ".minecraft/config/obscuria/aquamirae-client.toml",
+      "sha1": "300978dbae762422470e19a5de595e2a723a507a",
+      "size": 599,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/obscuria/aquamirae-client.toml"
+    },
+    {
+      "path": ".minecraft/config/obscuria/aquamirae-common.toml",
+      "sha1": "cd0354abec1bb24d4f6bb1f54181bdf7dd1260f1",
+      "size": 5807,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/obscuria/aquamirae-common.toml"
+    },
+    {
+      "path": ".minecraft/config/obscuria/cache/aquamirae-keepsakes.json",
+      "sha1": "944496ad821dbd8bb381ab8a5828c5096eda2394",
+      "size": 3227,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/obscuria/cache/aquamirae-keepsakes.json"
+    },
+    {
       "path": ".minecraft/config/obscuria/pillager_caravans-common.toml",
       "sha1": "ec27c1575e7779f218193d3c5bd52c578722702d",
       "size": 1375,
@@ -4081,16 +4165,23 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/obscuria/pillager_caravans-common.toml"
     },
     {
+      "path": ".minecraft/config/overflowingbars-client.toml",
+      "sha1": "d5482fa44a4b8c17f8e79174de364c45946a23b7",
+      "size": 3779,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/overflowingbars-client.toml"
+    },
+    {
       "path": ".minecraft/config/packetfixer.properties",
-      "sha1": "21bde458b281a6331443762859570fa296b328c7",
+      "sha1": "51f46e394540ade2d1c76764054f0097f90af296",
       "size": 479,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/packetfixer.properties"
     },
     {
       "path": ".minecraft/config/particlerain/config.json",
-      "sha1": "e88a8db26a08b3fba8dacd8d8a4d683faa6a543c",
-      "size": 904,
+      "sha1": "2e1d59aae0646983d76c42fa7bf6841b7771eec5",
+      "size": 934,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/particlerain/config.json"
     },
@@ -4151,15 +4242,22 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/rightclickharvest.json5"
     },
     {
+      "path": ".minecraft/config/rrls.toml",
+      "sha1": "1d7ad93d671300979abf0fbc0dff47a2f243c527",
+      "size": 899,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/rrls.toml"
+    },
+    {
       "path": ".minecraft/config/ryoamiclights.toml",
-      "sha1": "eaa5fe81b8b2b9ffa25a7500c8299e5534204595",
-      "size": 4266,
+      "sha1": "84deaf589dc8ad97b6c83128afd9eccd4762f2ef",
+      "size": 4568,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ryoamiclights.toml"
     },
     {
       "path": ".minecraft/config/scalablelux.properties",
-      "sha1": "4c488523585869cc4b4db64406b428ac766feb97",
+      "sha1": "b26e4efcafc95d2058dd6114033ffebd79718ce4",
       "size": 87,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/scalablelux.properties"
@@ -4236,8 +4334,8 @@
     },
     {
       "path": ".minecraft/config/sodium-options.json",
-      "sha1": "80cac287df55efd0dec841adff10634d6cb8f342",
-      "size": 756,
+      "sha1": "94d70099ae3f91eba4f1d774cc3e792d24959c19",
+      "size": 757,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/sodium-options.json"
     },
@@ -4331,6 +4429,13 @@
       "size": 1156,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/spelunkery-common.toml"
+    },
+    {
+      "path": ".minecraft/config/structure_layout_optimizer.jsonc",
+      "sha1": "12aa60b222be5b66d4744e0d02b2232ea20b36f8",
+      "size": 1058,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/structure_layout_optimizer.jsonc"
     },
     {
       "path": ".minecraft/config/subtle_effects/blocks.toml",
@@ -4579,7 +4684,7 @@
     },
     {
       "path": ".minecraft/config/xaero/minimap/profiles/default.cfg",
-      "sha1": "3fd6c7b353987e0df31f94805164be56cbaabecd",
+      "sha1": "736e89b5a0c5616f7677d3c760b0e396407258ec",
       "size": 3826,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/xaero/minimap/profiles/default.cfg"
@@ -4660,6 +4765,13 @@
       "size": 172,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/defaultconfigs/biolith/general.json"
+    },
+    {
+      "path": ".minecraft/config/inventoryprofilesnext/inventoryprofiles.json",
+      "sha1": "196128c8946abf266ea12e7bab10b8ba5d0eae78",
+      "size": 898,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/inventoryprofilesnext/inventoryprofiles.json"
     }
   ],
   "optional_catalog": [

@@ -34,6 +34,7 @@
 				glow_squid = true
 				glow_item_frame = true
 				squid = true
+				parrot = true
 				creeper = true
 				lightning_bolt = true
 				enderman = true
@@ -67,26 +68,30 @@
 
 			[light_sources.settings.entities.irons_spellbooks]
 				pyromancer = true
-				summoned_zombie = true
 				apothecarist = true
-				magic_missile = true
-				guiding_bolt = true
 				necromancer = true
 				archevoker = true
-				cryomancer = true
-				wisp = true
 				priest = true
 				summoned_skeleton = true
+				dead_king_corpse = true
+				summoned_zombie = true
+				cursed_armor_stand = true
+				magic_missile = true
+				guiding_bolt = true
+				cryomancer = true
+				wisp = true
 				icicle = true
 
 			[light_sources.settings.entities.mowziesmobs]
 				frozen_controller = true
 				umvuthi = true
 				ice_ball = true
+				elokosa_howler = true
 				ice_breath = true
 				umvuthana = true
 				frostmaw = true
 				grottol = true
+				elokosa_follower_howler = true
 				ferrous_wroughtnaut = true
 				camera_shake = true
 
@@ -108,6 +113,7 @@
 			[light_sources.settings.entities.creeperoverhaul]
 				swamp_creeper = true
 				snowy_creeper = true
+				bamboo_creeper = true
 				badlands_creeper = true
 				desert_creeper = true
 				dripstone_creeper = true
@@ -120,6 +126,10 @@
 			[light_sources.settings.entities.lootr]
 				lootr_minecart = true
 				item_frame = true
+
+			[light_sources.settings.entities.variantsandventures]
+				verdant = true
+				thicket = true
 
 			[light_sources.settings.entities.naturalist]
 				deer = true
@@ -149,12 +159,14 @@
 				ant = true
 				mole = true
 				komodo_dragon = true
+				giant_isopod = true
 				ray = true
 				tiger = true
 				bass = true
 				hedgehog = true
 				desert_scorpion = true
 				turkey = true
+				giraffe = true
 				clam = true
 				crab = true
 

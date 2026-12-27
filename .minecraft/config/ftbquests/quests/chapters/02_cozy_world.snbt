@@ -7,6 +7,7 @@
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "67A56E221F2589FE"
+	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -21,7 +22,10 @@
 				{
 					count: 2
 					id: "648279D4AF49C9AA"
-					item: { count: 1, id: "farmersdelight:beef_stew" }
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
 					type: "item"
 				}
 			]
@@ -54,7 +58,10 @@
 				{
 					count: 2
 					id: "4587BA0FB6012423"
-					item: { count: 1, id: "farmersdelight:hamburger" }
+					item: {
+						count: 1
+						id: "farmersdelight:hamburger"
+					}
 					type: "item"
 				}
 			]
@@ -86,18 +93,19 @@
 				{
 					count: 4
 					id: "212C091EE0A50F6B"
-					item: { count: 1, id: "minecraft:cooked_porkchop" }
+					item: {
+						count: 1
+						id: "minecraft:cooked_porkchop"
+					}
 					type: "item"
 				}
 			]
 			shape: "heart"
-			tasks: [
-				{
-					id: "3DAF143F9DA0BF08"
-					item: { count: 1, id: "farmersdelight:skillet" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3DAF143F9DA0BF08"
+				item: { count: 1, id: "farmersdelight:skillet" }
+				type: "item"
+			}]
 			x: -1.0d
 			y: -2.0d
 		}
@@ -113,18 +121,19 @@
 				{
 					count: 16
 					id: "22020638DC2B74BD"
-					item: { count: 1, id: "minecraft:bone_meal" }
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
 					type: "item"
 				}
 			]
 			shape: "heart"
-			tasks: [
-				{
-					id: "2DA3DDC27966B031"
-					item: { count: 1, id: "farmersdelight:rich_soil" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "2DA3DDC27966B031"
+				item: { count: 1, id: "farmersdelight:rich_soil" }
+				type: "item"
+			}]
 			x: 1.0d
 			y: -2.0d
 		}
@@ -202,7 +211,10 @@
 				{
 					count: 16
 					id: "14ACB94C6DC338BC"
-					item: { count: 1, id: "supplementaries:rope" }
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
 					type: "item"
 				}
 			]
@@ -235,7 +247,10 @@
 				{
 					count: 3
 					id: "3D250D8FC5804A9C"
-					item: { count: 1, id: "minecraft:emerald" }
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
 					type: "item"
 				}
 			]
@@ -267,7 +282,10 @@
 				{
 					count: 32
 					id: "16126FE96C167666"
-					item: { count: 1, id: "minecraft:arrow" }
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
 					type: "item"
 				}
 			]
@@ -331,7 +349,10 @@
 				{
 					count: 2
 					id: "730C32C7B1479AD4"
-					item: { count: 1, id: "handcrafted:red_cushion" }
+					item: {
+						count: 1
+						id: "handcrafted:red_cushion"
+					}
 					type: "item"
 				}
 			]
@@ -390,22 +411,20 @@
 			y: 0.5d
 		}
 		{
-			icon: { id: "minecraft:honeycomb" }
+			icon: {
+				id: "minecraft:honeycomb"
+			}
 			id: "7F7E912A6A10FB1C"
-			rewards: [
-				{
-					id: "58D89FF32E48C922"
-					type: "xp"
-					xp: 60
-				}
-			]
+			rewards: [{
+				id: "58D89FF32E48C922"
+				type: "xp"
+				xp: 60
+			}]
 			shape: "circle"
-			tasks: [
-				{
-					id: "6D0BBCDF71A85D88"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6D0BBCDF71A85D88"
+				type: "checkmark"
+			}]
 			x: -5.0d
 			y: 3.0d
 		}
@@ -421,18 +440,19 @@
 				{
 					count: 2
 					id: "70A7B2DB33884BBE"
-					item: { count: 1, id: "golemoverhaul:honey_blob" }
+					item: {
+						count: 1
+						id: "golemoverhaul:honey_blob"
+					}
 					type: "item"
 				}
 			]
 			shape: "rsquare"
-			tasks: [
-				{
-					id: "27A3807DB7367266"
-					item: { count: 1, id: "golemoverhaul:clay_golem_statue" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "27A3807DB7367266"
+				item: { count: 1, id: "golemoverhaul:clay_golem_statue" }
+				type: "item"
+			}]
 			x: -2.5d
 			y: 3.0d
 		}
@@ -448,7 +468,10 @@
 				{
 					count: 6
 					id: "36E8CE8E9A05A2EF"
-					item: { count: 1, id: "minecraft:emerald" }
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
 					type: "item"
 				}
 			]
@@ -510,40 +533,39 @@
 				}
 				{
 					id: "16230C6F9B8F4964"
-					item: { count: 1, id: "ribbits:maraca" }
+					item: {
+						count: 1
+						id: "ribbits:maraca"
+					}
 					type: "item"
 				}
 			]
 			shape: "heart"
 			size: 1.25d
-			tasks: [
-				{
-					id: "48D79184849903B2"
-					item: { count: 1, id: "ribbits:swamp_lantern" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "48D79184849903B2"
+				item: { count: 1, id: "ribbits:swamp_lantern" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 3.0d
 		}
 		{
 			dependencies: ["3DFAAB80071062B3"]
-			icon: { id: "minecraft:filled_map" }
+			icon: {
+				id: "minecraft:filled_map"
+			}
 			id: "58ECFF3562679566"
-			rewards: [
-				{
-					id: "519B364335ADE518"
-					type: "xp"
-					xp: 40
-				}
-			]
+			rewards: [{
+				id: "519B364335ADE518"
+				type: "xp"
+				xp: 40
+			}]
 			shape: "circle"
-			tasks: [
-				{
-					id: "2552537FA3B2B35F"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "2552537FA3B2B35F"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 5.0d
 		}
@@ -559,19 +581,20 @@
 				{
 					count: 4
 					id: "64C26D7C29BF982D"
-					item: { count: 1, id: "minecraft:cooked_beef" }
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
 					type: "item"
 				}
 			]
 			shape: "heart"
 			size: 1.2d
-			tasks: [
-				{
-					id: "41484A650F7CA93E"
-					item: { count: 1, id: "minecraft:campfire" }
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "41484A650F7CA93E"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
 			x: -5.0d
 			y: -4.2d
 		}
@@ -587,7 +610,10 @@
 				{
 					count: 8
 					id: "22AEE89A73A25FBE"
-					item: { count: 1, id: "spelunkery:glowstick" }
+					item: {
+						count: 1
+						id: "spelunkery:glowstick"
+					}
 					type: "item"
 				}
 			]
@@ -683,7 +709,10 @@
 				{
 					count: 4
 					id: "2B2BB739BA7A0644"
-					item: { count: 1, id: "immersive_weathering:icicle" }
+					item: {
+						count: 1
+						id: "immersive_weathering:icicle"
+					}
 					type: "item"
 				}
 			]
@@ -705,7 +734,9 @@
 		}
 		{
 			dependencies: ["58ECFF3562679566"]
-			icon: { id: "minecraft:mossy_stone_bricks" }
+			icon: {
+				id: "minecraft:mossy_stone_bricks"
+			}
 			id: "401DC78BA5A9A8C0"
 			rewards: [
 				{
@@ -721,12 +752,10 @@
 			]
 			shape: "diamond"
 			size: 1.25d
-			tasks: [
-				{
-					id: "799D3A621F6AF17E"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "799D3A621F6AF17E"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 7.0d
 		}

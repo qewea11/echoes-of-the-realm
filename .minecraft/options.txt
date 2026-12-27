@@ -16,7 +16,7 @@ fullscreen:true
 gamma:0.85
 graphicsMode:0
 guiScale:3
-maxFps:220
+maxFps:215
 mipmapLevels:2
 narrator:0
 particles:2
@@ -104,7 +104,7 @@ key_key.pickItem:key.mouse.middle
 key_key.command:key.keyboard.slash
 key_key.socialInteractions:key.keyboard.p
 key_key.screenshot:key.keyboard.f2
-key_key.togglePerspective:key.mouse.4
+key_key.togglePerspective:key.mouse.5
 key_key.smoothCamera:key.keyboard.unknown
 key_key.fullscreen:key.keyboard.f11
 key_key.spectatorOutlines:key.keyboard.unknown
@@ -132,6 +132,8 @@ key_zume.zoom_in:key.keyboard.equal
 key_zume.zoom_out:key.keyboard.minus
 key_supplementaries.keybind.quiver:key.keyboard.q:ALT
 key_key.corpse.death_history:key.keyboard.k
+key_key.astikorcartsredux.action:key.keyboard.r
+key_key.astikorcartsredux.slow:key.keyboard.z
 key_key.curios.open.desc:key.keyboard.h
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
@@ -234,10 +236,10 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:ALT
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
 key_key.carry.desc:key.keyboard.unknown
 key_key.mebahelrpgrquest.open_journal:key.keyboard.j:ALT
@@ -306,7 +308,13 @@ key_artifacts.key.charm_of_sinking.toggle:key.keyboard.unknown
 key_artifacts.key.night_vision_goggles.toggle:key.keyboard.unknown
 key_artifacts.key.scarf_of_invisibility.toggle:key.keyboard.unknown
 key_artifacts.key.universal_attractor.toggle:key.keyboard.unknown
-key_key.shadesbro.ability_wheel:key.mouse.5
+key_key.shadesbro.ability_wheel:key.mouse.4
+key_key.shadesbro.ability_laser:key.keyboard.unknown
+key_key.shadesbro.ability_smoke:key.keyboard.unknown
+key_key.shadesbro.ability_timestop:key.keyboard.unknown
+key_key.shadesbro.ability_thunder:key.keyboard.unknown
+key_key.shadesbro.ability_dash:key.keyboard.unknown
+key_key.shadesbro.ability_will:key.keyboard.unknown
 key_key.apotheosis.toggle_radial_mining:key.keyboard.o:CONTROL
 key_key.apotheosis.toggle_attribute_bonuses:key.keyboard.k:CONTROL
 key_key.apotheosis.open_world_tier_select:key.keyboard.t:CONTROL
@@ -319,6 +327,7 @@ key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
 key_key.jade.show_details:key.keyboard.left.shift
+key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift
 key_key.irons_spellbooks.spell_wheel:key.keyboard.r
 key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.unknown
 key_key.irons_spellbooks.spellbook_cast:key.keyboard.v

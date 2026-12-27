@@ -4,7 +4,8 @@
     "particleAmount": 550,
     "particleStormDensity": 1.0,
     "particleDistance": 16,
-    "surfaceRange": 48
+    "surfaceRange": 48,
+    "maxParticleAmount": 550
   },
   "sound": {
     "rainVolume": 0.2,
