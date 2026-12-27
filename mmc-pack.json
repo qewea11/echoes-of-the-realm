@@ -8,6 +8,7 @@
             ],
             "cachedName": "LWJGL 3",
             "cachedVersion": "3.3.3",
+            "cachedVolatile": true,
             "dependencyOnly": true,
             "uid": "org.lwjgl3",
             "version": "3.3.3"
@@ -27,6 +28,9 @@
         },
         {
             "cachedConflicts": [
+                {
+                    "uid": "com.cleanroommc.cleanroom"
+                },
                 {
                     "uid": "com.mumfrey.liteloader"
                 },

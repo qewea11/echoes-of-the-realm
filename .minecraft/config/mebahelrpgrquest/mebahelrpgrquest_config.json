@@ -13,7 +13,7 @@
   "shareQuestsBetweenPlayers": false,
   "inventoryJournalButtonPosition": "left",
   "hideInventoryJournalButton": false,
-  "questTrackerPosition": "top_left",
+  "questTrackerPosition": "bottom_left",
   "questTrackerScale": 1.0,
   "showQuestTrackerDirection": true,
   "showCompanionHud": true,

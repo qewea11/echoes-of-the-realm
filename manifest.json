@@ -1,25 +1,32 @@
 {
-  "schema": 1,
+  "schema": 2,
   "pack_name": "ECHOES OF THE REALM",
-  "version": "v1.2.0",
+  "version": "v1.3.0",
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "repo": "qewea11/echoes-of-the-realm",
   "branch": "main",
-  "generated_at": "2026-12-25T13:46:11+00:00",
+  "generated_at": "2026-12-27T14:17:42+00:00",
   "managed_roots": [
     ".minecraft/mods",
     ".minecraft/resourcepacks",
     ".minecraft/shaderpacks"
   ],
   "stats": {
-    "total_files": 681,
-    "modrinth_files": 204,
-    "github_files": 477,
-    "modrinth_mb": 588.66,
-    "github_mb": 13.09
+    "base_files": 663,
+    "optional_items": 31,
+    "github_files": 479,
+    "modrinth_base_mb": 502.31,
+    "github_mb": 13.15
   },
   "files": [
+    {
+      "path": ".minecraft/mods/Adventure/aquamirae-neoforge-1.21.1-7.2.13.jar",
+      "sha1": "9ecfe49fcdc9266d4e2d3c6a05b7374ebc5f6f45",
+      "size": 26105694,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/k23mNPhZ/versions/lKu7coya/aquamirae-neoforge-1.21.1-7.2.13.jar"
+    },
     {
       "path": ".minecraft/mods/Adventure/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
@@ -50,8 +57,8 @@
     },
     {
       "path": ".minecraft/mods/Custom/shadesbro-1.0.0.jar",
-      "sha1": "3878aa46479ee064f6c2cf8c090e4b564309cf00",
-      "size": 288914,
+      "sha1": "828692f3bc67a95cff9fbe181fd787f75b0cb53f",
+      "size": 290579,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/mods/Custom/shadesbro-1.0.0.jar"
     },
@@ -63,13 +70,6 @@
       "url": "https://cdn.modrinth.com/data/fM515JnW/versions/T5hbW7m4/AmbientSounds_NEOFORGE_v6.4.1_mc1.21.1.jar"
     },
     {
-      "path": ".minecraft/mods/Decoration/CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar.disabled",
-      "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8",
-      "size": 139528,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/rZdpFGSR/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar"
-    },
-    {
       "path": ".minecraft/mods/Decoration/Immersive-weathering-V1.0.4-neoforge-beta.jar",
       "sha1": "011571c9eca3613ca2f4275da922eb3ec12061e1",
       "size": 2283529,
@@ -77,25 +77,11 @@
       "url": "https://cdn.modrinth.com/data/AtjxBimt/versions/n3NgrJOg/Immersive-weathering-V1.0.4-neoforge-beta.jar"
     },
     {
-      "path": ".minecraft/mods/Decoration/LivingWind-NeoForge-1.21.1-v1.5.1.jar.disabled",
-      "sha1": "d4411eb1743e20a9e359fd47b16600c26ddc7e3b",
-      "size": 20913676,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/gP8Rl27v/versions/CS0av63P/LivingWind-NeoForge-1.21.1-v1.5.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Decoration/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar",
       "sha1": "71bd6de2b01441d92be1e109879b76b7750bd787",
       "size": 7096988,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/JIEwmDVI/versions/f3SxKzof/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/SnowRealMagic-1.21.1-NeoForge-12.2.11.jar.disabled",
-      "sha1": "f43fad548a041a3bb1b12ea80b641d26a31da6c9",
-      "size": 3916002,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/iJNje1E8/versions/fPiIkYkt/SnowRealMagic-1.21.1-NeoForge-12.2.11.jar"
     },
     {
       "path": ".minecraft/mods/Decoration/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
@@ -112,34 +98,6 @@
       "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/f5AlVVcs/amendments-1.21-2.3.7-neoforge.jar"
     },
     {
-      "path": ".minecraft/mods/Decoration/entity_model_features-3.3.17-1.21-neoforge.jar.disabled",
-      "sha1": "bbca9976182ba16331d49017c81d98465b229c41",
-      "size": 678933,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/u8G9bycc/entity_model_features-3.3.17-1.21-neoforge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/entity_texture_features-7.2.11-1.21-neoforge.jar.disabled",
-      "sha1": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
-      "size": 837144,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/footprintparticle-0.7.1+1.21.1-neoforge.jar.disabled",
-      "sha1": "978cb5c943028b4011f950f2f3eb7d4481d1db42",
-      "size": 72360,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/xZQOoOaY/versions/2V0cTg06/footprintparticle-0.7.1%2B1.21.1-neoforge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/grassiergrass-neoforge-1.4.5+mc1.21.1.jar.disabled",
-      "sha1": "679fa7d59ef34fc9a28534d6d9f2b227c9033719",
-      "size": 2350729,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/3jCB9cn2/versions/hWKkBn3u/grassiergrass-neoforge-1.4.5%2Bmc1.21.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Decoration/handcrafted-neoforge-1.21.1-4.0.3.jar",
       "sha1": "8ecd27f1d66f9b742cfae3c8ffa773765f574b52",
       "size": 7132842,
@@ -147,46 +105,11 @@
       "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar"
     },
     {
-      "path": ".minecraft/mods/Decoration/holdmyitems-6.0.1-1.21.1-neoforge.jar.disabled",
-      "sha1": "80249df9b370e414d9a7162ff13ad9c02ca8e073",
-      "size": 2474461,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/AP8rDDLS/versions/X1z6gtYp/holdmyitems-6.0.1-1.21.1-neoforge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar.disabled",
-      "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
-      "size": 1870785,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Decoration/particlerain-4.0.5+1.21.1-neoforge.jar",
       "sha1": "4d2063c6128353f4b4d21cf6bfe2e46808a0f781",
       "size": 626924,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/fUkofi3G/particlerain-4.0.5%2B1.21.1-neoforge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/rustling_leaves-neoforge-1.21.1-2.9.3.jar.disabled",
-      "sha1": "771305d3132edd16092be24ef004a3645ae1484b",
-      "size": 709225,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/Iawrz1d2/versions/na1uZwnr/rustling_leaves-neoforge-1.21.1-2.9.3.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar.disabled",
-      "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
-      "size": 1905793,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar"
-    },
-    {
-      "path": ".minecraft/mods/Decoration/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
-      "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
-      "size": 207659,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
     },
     {
       "path": ".minecraft/mods/Decoration/supplementaries-1.21.1-4.1.8-neoforge.jar",
@@ -224,6 +147,13 @@
       "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar"
     },
     {
+      "path": ".minecraft/mods/Food/cakechomps-neoforge-10.0.1+1.21.1.jar",
+      "sha1": "c20934c0ec249173a3c9bfabfde12d651da231d0",
+      "size": 25871,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/g646EoqQ/versions/EaDMwEYt/cakechomps-neoforge-10.0.1%2B1.21.1.jar"
+    },
+    {
       "path": ".minecraft/mods/Game-Mechanics/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
       "sha1": "376c02e44dfcb44b79a494b1dba87b2ffb24277f",
       "size": 152297,
@@ -238,25 +168,11 @@
       "url": "https://cdn.modrinth.com/data/9hx3AbJM/versions/MxbfrOEv/EasyMagic-v21.1.4-1.21.1-NeoForge.jar"
     },
     {
-      "path": ".minecraft/mods/Game-Mechanics/FallingTree-1.21.1-1.21.1.11.jar.disabled",
-      "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7",
-      "size": 496356,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar"
-    },
-    {
       "path": ".minecraft/mods/Game-Mechanics/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar",
       "sha1": "1d8eec39ed44414af14d14c0dfb5abd097e77491",
       "size": 55937,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/kAbmpvF3/LeavesBeGone-v21.1.1-1.21.1-NeoForge.jar"
-    },
-    {
-      "path": ".minecraft/mods/Game-Mechanics/Simple-Vein-Miner-1.2-NeoForge-1.21.1.jar.disabled",
-      "sha1": "49ad92b2969478f459b8d06487a8645852cf2f93",
-      "size": 45698,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/PFx6KeS7/versions/PrOVZx3c/Simple%20Vein%20Miner%201.2%20-%20NeoForge%201.21.1.jar"
     },
     {
       "path": ".minecraft/mods/Game-Mechanics/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
@@ -362,6 +278,13 @@
       "size": 326063,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar"
+    },
+    {
+      "path": ".minecraft/mods/Library/Prism-1.21.1-neoforge-1.0.11.jar",
+      "sha1": "1ae6f7be2ba8f963344dbf27e552920a7bc7a35f",
+      "size": 62031,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/kMcz2lDj/Prism-1.21.1-neoforge-1.0.11.jar"
     },
     {
       "path": ".minecraft/mods/Library/Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -551,13 +474,6 @@
       "size": 347841,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
-    },
-    {
-      "path": ".minecraft/mods/Library/midnightlib-neoforge-1.10.1+1.21.1.jar",
-      "sha1": "eb26850cc237b58cc7ff8802673f5058b2f1c5f1",
-      "size": 65542,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/BnYxyl21/midnightlib-neoforge-1.10.1%2B1.21.1.jar"
     },
     {
       "path": ".minecraft/mods/Library/moonlight-1.21.1-3.9.6-neoforge.jar",
@@ -777,6 +693,13 @@
       "url": "https://cdn.modrinth.com/data/rmFH8I1v/versions/TFGMCLED/KryptonFoxified-0.1.0%2Bmc1.21.jar"
     },
     {
+      "path": ".minecraft/mods/Optimization/Ksyxis-1.4.6.jar",
+      "sha1": "6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f",
+      "size": 23873,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/2ecVyZ49/versions/kzLBJQLn/Ksyxis-1.4.6.jar"
+    },
+    {
       "path": ".minecraft/mods/Optimization/ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar",
       "sha1": "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e",
       "size": 176443,
@@ -868,6 +791,13 @@
       "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9%2Bmc1.21.1.jar"
     },
     {
+      "path": ".minecraft/mods/Optimization/rrls-5.0.11+mc1.21.1-forge.jar",
+      "sha1": "acc4b6deca5c9cc87c33f114daf5d8f75081ed85",
+      "size": 180458,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ZP7xHXtw/versions/1W53KOea/rrls-5.0.11%2Bmc1.21.1-forge.jar"
+    },
+    {
       "path": ".minecraft/mods/Optimization/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
       "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
       "size": 483383,
@@ -880,6 +810,13 @@
       "size": 1298426,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
+    },
+    {
+      "path": ".minecraft/mods/Optimization/structure_layout_optimizer-neoforge-1.0.14.jar",
+      "sha1": "b674b1e8828851e54a364eee542161448e4aa494",
+      "size": 94978,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar"
     },
     {
       "path": ".minecraft/mods/Storage/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
@@ -901,6 +838,13 @@
       "size": 19123767,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/UjX6dr61/create-1.21.1-6.0.10.jar"
+    },
+    {
+      "path": ".minecraft/mods/Transportation/astikorcartsredux-1.2.4.jar",
+      "sha1": "aaede46046d3989a5f58ccf00466e186119f54bd",
+      "size": 576717,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/mnLFouB0/versions/JtPCk233/astikorcartsredux-1.2.4.jar"
     },
     {
       "path": ".minecraft/mods/Transportation/waystones-neoforge-1.21.1-21.1.48.jar",
@@ -973,6 +917,13 @@
       "url": "https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar"
     },
     {
+      "path": ".minecraft/mods/Utility/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar",
+      "sha1": "e7d3b66f3afe115c709749739f26f807ca8e827b",
+      "size": 81808,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/atHH8NyV/versions/BabRJO04/LegendaryTooltips-1.21.1-neoforge-1.5.5.jar"
+    },
+    {
       "path": ".minecraft/mods/Utility/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
       "size": 73938,
@@ -992,6 +943,13 @@
       "size": 306668,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+    },
+    {
+      "path": ".minecraft/mods/Utility/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
+      "sha1": "a9dea4b9ef893fc955512ff2dee75c9c82e09a52",
+      "size": 78482,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/XD7XOrAF/versions/PYRrjTaY/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar"
     },
     {
       "path": ".minecraft/mods/Utility/RyoamicLights-neoforge-0.2.11+mc1.21.1.jar",
@@ -1029,25 +987,11 @@
       "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/TyNITLDY/attributefix-neoforge-1.21.1-21.1.3.jar"
     },
     {
-      "path": ".minecraft/mods/Utility/blur-neoforge-6.3.1+1.21.1.jar.disabled",
-      "sha1": "5e70c05c8233e72a0a5647c72355b46b11711029",
-      "size": 211164,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/xONakKZi/blur-neoforge-6.3.1%2B1.21.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Utility/chat_heads-0.15.7-neoforge-1.21.jar",
       "sha1": "536b2af675229d2a33eb4cf5afbe7148a62d5f3f",
       "size": 91948,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar"
-    },
-    {
-      "path": ".minecraft/mods/Utility/chatanimation-neoforge-1.3.6+mc1.21.jar.disabled",
-      "sha1": "299f68e16b49600c739b9571defb186634a51e9b",
-      "size": 1060695,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/Cd7yymPi/chatanimation-neoforge-1.3.6%2Bmc1.21.jar"
     },
     {
       "path": ".minecraft/mods/Utility/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar",
@@ -1062,6 +1006,13 @@
       "size": 256086,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/DMu0oBKf/versions/IhkQpEve/craftingtweaks-neoforge-1.21.1-21.1.11.jar"
+    },
+    {
+      "path": ".minecraft/mods/Utility/draggable_lists-mc1.20.6-1.0.8-build.44.jar",
+      "sha1": "5df77b42f028285321f9277fe72e4d2b407f5433",
+      "size": 97906,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/aLcHfalx/versions/kgy0Eg0q/draggable_lists-mc1.20.6-1.0.8-build.44.jar"
     },
     {
       "path": ".minecraft/mods/Utility/effortlessbuilding-4.2+1.21.1.jar",
@@ -1092,20 +1043,6 @@
       "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar"
     },
     {
-      "path": ".minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled",
-      "sha1": "e1de9877e7b10629175168cd4e530577c860f16e",
-      "size": 2915,
-      "source": "github",
-      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled"
-    },
-    {
-      "path": ".minecraft/mods/Utility/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar.disabled",
-      "sha1": "66b0785ac9c4dd4d1740229b13cf7035a54be88c",
-      "size": 190601,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/hsPB5xMD/versions/aUGL2knt/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar"
-    },
-    {
       "path": ".minecraft/mods/Utility/jei-1.21.1-neoforge-19.76.1.484.jar",
       "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
       "size": 7104181,
@@ -1127,32 +1064,18 @@
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar"
     },
     {
+      "path": ".minecraft/mods/Utility/removeanvilnevertooexpensive-neoforge-1.21.1-1.21.1-0.1.jar",
+      "sha1": "b4c1fb0abb2f3f710698a60eb08de56eb2322605",
+      "size": 10280,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/Dpr49XzW/versions/Thd3I6WF/removeanvilnevertooexpensive-neoforge-1.21.1-1.21.1-0.1.jar"
+    },
+    {
       "path": ".minecraft/mods/Utility/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
       "sha1": "bddbccd689529f7f7ab04479e62c5e09b0be6be5",
       "size": 381204,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar"
-    },
-    {
-      "path": ".minecraft/mods/Utility/smooth_hover-neoforge-1.0.jar.disabled",
-      "sha1": "5da1ad3c92b8ebf3e7092133619327b5a762cd07",
-      "size": 72199,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/yQPKBg26/versions/jEeBcK87/smooth_hover-neoforge-1.0.jar"
-    },
-    {
-      "path": ".minecraft/mods/Utility/smoothgui-neoforge-2.1.1+mc1.21.jar.disabled",
-      "sha1": "9e9cce033e04b843f3a9e730efce74dd03def0ae",
-      "size": 723111,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar"
-    },
-    {
-      "path": ".minecraft/mods/Utility/smoothswapping-0.9.3.2-1.21.1-neoforge.jar.disabled",
-      "sha1": "00338f16b360d6b24b53fc8f92b76256729aee75",
-      "size": 62900,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar"
     },
     {
       "path": ".minecraft/mods/Utility/trade-cycling-neoforge-1.21.1-1.0.23.jar",
@@ -1337,6 +1260,13 @@
       "url": "https://cdn.modrinth.com/data/tpehi7ww/versions/BYUUUeZA/dungeons-and-taverns-v4.4.4.jar"
     },
     {
+      "path": ".minecraft/mods/Worldgen/improved-village-placement-1.2.0-neoforge-21.1.jar",
+      "sha1": "d0b9a0bdcf1ca993df47818076aeaa53aa19b878",
+      "size": 141569,
+      "source": "modrinth",
+      "url": "https://cdn.modrinth.com/data/KA0MllEw/versions/IcUlcX5J/improved-village-placement-1.2.0-neoforge-21.1.jar"
+    },
+    {
       "path": ".minecraft/mods/Worldgen/letsdo-bloomingnature-neoforge-1.1.15.jar",
       "sha1": "f860dbf545e3c39fb16cb0bcaba470efa95a9cb2",
       "size": 3478693,
@@ -1379,39 +1309,11 @@
       "url": "https://cdn.modrinth.com/data/V4m4d57a/versions/mUnGzjAw/ffmodsubfolders-0.6.1%2B1.21.1-neoforge.jar"
     },
     {
-      "path": ".minecraft/resourcepacks/Better-Leaves-9.6.zip",
-      "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
-      "size": 1977146,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip"
-    },
-    {
       "path": ".minecraft/resourcepacks/Default-Dark-Mode-1.21.2-2026.12.0.zip",
       "sha1": "8df5d3691cd3e8496115f65fa39088a3620af48f",
       "size": 750305,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/6SLU7tS5/versions/fs8V82bG/Default-Dark-Mode-1.21.2-2026.12.0.zip"
-    },
-    {
-      "path": ".minecraft/resourcepacks/End City Panorama V2.zip",
-      "sha1": "241de7ac748115bcc3d760246bfadc1e38b74294",
-      "size": 14514881,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/tk0q8cyJ/versions/REaAsEr1/End%20City%20Panorama%20V2.zip"
-    },
-    {
-      "path": ".minecraft/resourcepacks/FA+All_Extensions-v1.10.3.zip",
-      "sha1": "c6394c5dac5e2194a3ba3b069174c3e2a46e0e0b",
-      "size": 554384,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/YAVTU8mK/versions/vrCmJytA/FA%2BAll_Extensions-v1.10.3.zip"
-    },
-    {
-      "path": ".minecraft/resourcepacks/Faithful 64x - Release 6.zip",
-      "sha1": "303bf334a2d0015bde217526485ec977c8f81b7b",
-      "size": 16767880,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/BauEG3pq/Faithful%2064x%20-%20Release%206.zip"
     },
     {
       "path": ".minecraft/resourcepacks/Fancy Crops v1.3.zip",
@@ -1421,25 +1323,11 @@
       "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip"
     },
     {
-      "path": ".minecraft/resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
-      "sha1": "93b351858ff374e187f9e87dce88fbd2ea69e865",
-      "size": 743111,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip"
-    },
-    {
       "path": ".minecraft/resourcepacks/LowOnFire v26.2§8.zip",
       "sha1": "96932a034fff4cd0cad08ba12db730450c4772da",
       "size": 42760,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/RRxvWKNC/versions/yQdcUfnr/LowOnFire%20v26.2%C2%A78.zip"
-    },
-    {
-      "path": ".minecraft/resourcepacks/MedievalMusic_1.21.zip",
-      "sha1": "f681fa4fecdab0095b1fa54556ed70a9a3094448",
-      "size": 35258063,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/baxFehVE/versions/5SpXgeaa/MedievalMusic_1.21.zip"
     },
     {
       "path": ".minecraft/resourcepacks/Simple Grass Flowers v2.0.0.zip",
@@ -1463,32 +1351,11 @@
       "url": "https://cdn.modrinth.com/data/4YkvO5Rp/versions/np1Effoc/Whimscape_1.20.2-1.21.11_r7.zip"
     },
     {
-      "path": ".minecraft/resourcepacks/enchant icons 1.21 v1.3.zip",
-      "sha1": "f6f810c40d178b636b36a24bce40e91be9afe8ce",
-      "size": 168408,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/6vhHOIKw/versions/L6NvKcZN/enchant%20icons%201.21%20v1.3.zip"
-    },
-    {
-      "path": ".minecraft/resourcepacks/§f§lActually §6§l3D §fBlocks & Items!§7.zip",
-      "sha1": "98b4e41b7698af9cf9ed8dab30c0fedd65fcc32a",
-      "size": 8583104,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/5048Qu03/versions/IKDr9x0v/%C2%A7f%C2%A7lActually%20%C2%A76%C2%A7l3D%20%C2%A7fBlocks%20%26%20Items%21%C2%A77.zip"
-    },
-    {
       "path": ".minecraft/shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
       "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
       "size": 1791406,
       "source": "modrinth",
       "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip"
-    },
-    {
-      "path": ".minecraft/shaderpacks/MakeUp-UltraFast-9.6b.zip",
-      "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
-      "size": 406863,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
     },
     {
       "path": ".minecraft/shaderpacks/Mellow v3.5.1.zip",
@@ -1499,36 +1366,29 @@
     },
     {
       "path": ".minecraft/shaderpacks/Mellow v3.5.1.zip.txt",
-      "sha1": "f12e18656743d06b3d14f212b86ac4800a6d1944",
+      "sha1": "a66461f83339b25593f6a12100e04e8fbe9aea31",
       "size": 96,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/shaderpacks/Mellow%20v3.5.1.zip.txt"
     },
     {
-      "path": ".minecraft/shaderpacks/miniature-shader-2.19.zip",
-      "sha1": "f66501ebcc5197f72ef19065eb0fa851707d7f9f",
-      "size": 43913,
-      "source": "modrinth",
-      "url": "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip"
-    },
-    {
       "path": "instance.cfg",
-      "sha1": "ccfa204ea3514bba7143072b9934ef4fb79f365b",
-      "size": 3270,
+      "sha1": "98443673c30bfc5ff766a163b6d294f4fa674d3c",
+      "size": 2637,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/instance.cfg"
     },
     {
       "path": "mmc-pack.json",
-      "sha1": "1332fafcd1fae943a445a54aed51787676e5eadf",
-      "size": 1475,
+      "sha1": "fac221511323c15267a69333285673726c595055",
+      "size": 1603,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/mmc-pack.json"
     },
     {
       "path": ".minecraft/options.txt",
-      "sha1": "0cc5a29306a56a3d681836e1411b7f4a62134e79",
-      "size": 15704,
+      "sha1": "55529732e2f0d14412bf362b7f5cc6afa3c6af55",
+      "size": 15705,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/options.txt"
     },
@@ -3396,7 +3256,7 @@
     },
     {
       "path": ".minecraft/config/fabric/indigo-renderer.properties",
-      "sha1": "9893025634d348c04bce81fdc092028c6254760c",
+      "sha1": "da23465a2ed840b40065c2b8a417d6cd99faf313",
       "size": 287,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/fabric/indigo-renderer.properties"
@@ -3606,106 +3466,106 @@
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapter_groups.snbt",
-      "sha1": "b2fb5e33e6d18465f2f3bf3d39c66f351d04a950",
-      "size": 113,
+      "sha1": "fb1b9516fed86d93d6292e61513cef178deb67be",
+      "size": 128,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapter_groups.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/00_guide.snbt",
-      "sha1": "5635371ee1f3031d6198b3125ee09e5eb30a6dc5",
-      "size": 3737,
+      "sha1": "8d5aa8258c9db6185fce7d63c292fca5b2e4424a",
+      "size": 4590,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/00_guide.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/01_start.snbt",
-      "sha1": "17b489dc85364f5a21939f238643d9ea5f188d48",
-      "size": 9758,
+      "sha1": "17a4cdb91c3a40b85c0a24658d898753ca758e41",
+      "size": 9737,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/01_start.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/02_cozy_world.snbt",
-      "sha1": "fd57ec74b3ed3c5cd6a7677cd4e3fac780413961",
-      "size": 12826,
+      "sha1": "2830d86742a6794ae8e90f6c163b3e4d46e5e9f3",
+      "size": 12695,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/02_cozy_world.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/03_create.snbt",
-      "sha1": "e8c141f5ca43b8bbd23293bd5c97670bf0f3a23f",
-      "size": 11847,
+      "sha1": "11970c1896468662bc52f2ede9b06f5c08c4bef6",
+      "size": 11818,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/03_create.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/04_magic.snbt",
-      "sha1": "cea0f9b1aca21f44fac3992c23d1b7bf7844166d",
-      "size": 10536,
+      "sha1": "75bc8d88a566c785e1896be8eb4aa2d30a8438f5",
+      "size": 8998,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/04_magic.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/05_apotheosis.snbt",
-      "sha1": "4cc6f492543b5849023ffd2860f0ffd70dd98e0f",
-      "size": 8468,
+      "sha1": "4cce7b9ac78223b65bb64d2c71400eb279bd9df4",
+      "size": 8510,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/05_apotheosis.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/06_eyes_dimensions.snbt",
-      "sha1": "a774097031fc17865e84da25726b3b764bd38306",
-      "size": 8915,
+      "sha1": "25d6a43c390320afb2c0e439d6506e1c2baaee52",
+      "size": 9084,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/06_eyes_dimensions.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/chapters/07_bosses.snbt",
-      "sha1": "95ec891c912f7068126fc917c044c4ed9bbc9782",
-      "size": 14002,
+      "sha1": "0c0fc4dae26c97a38de62106ff4012136e60daad",
+      "size": 13726,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/chapters/07_bosses.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/data.snbt",
-      "sha1": "4d722ab907039ac3c1e35c72a7994354654b141e",
-      "size": 757,
+      "sha1": "7301755eea72dc99eb44d1b34491c3cb2943a47c",
+      "size": 600,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/data.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/lang/en_us.snbt",
-      "sha1": "43ee5e8b2a597c9c30858a2f9382ab1d0a0cc87e",
-      "size": 74301,
+      "sha1": "cc6f263c9a21f364dcda83f6f675a9cb36bbb4a0",
+      "size": 76869,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/lang/en_us.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/lang/ru_ru.snbt",
-      "sha1": "43ee5e8b2a597c9c30858a2f9382ab1d0a0cc87e",
-      "size": 74301,
+      "sha1": "cc6f263c9a21f364dcda83f6f675a9cb36bbb4a0",
+      "size": 76869,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/lang/ru_ru.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/adventure_crate.snbt",
-      "sha1": "750e63e375a41c34ac4ac960fa967f2fc3445619",
-      "size": 1375,
+      "sha1": "881d77444ac826f68863ccd104e7d4d02b015a0e",
+      "size": 1307,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/adventure_crate.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/basic_supplies.snbt",
-      "sha1": "3ddf57d874adc5b11f020dbb52af83a879b95647",
-      "size": 1358,
+      "sha1": "953c544487739a1886bd474a654d845425f6e88e",
+      "size": 1288,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/basic_supplies.snbt"
     },
     {
       "path": ".minecraft/config/ftbquests/quests/reward_tables/boss_trophy_crate.snbt",
-      "sha1": "236d5dacc16efac98704069aaaf6251b3bf84032",
-      "size": 1367,
+      "sha1": "e24bbb6748dfaf2798b764229d0489eeabbf1cd2",
+      "size": 1307,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ftbquests/quests/reward_tables/boss_trophy_crate.snbt"
     },
@@ -3816,7 +3676,7 @@
     },
     {
       "path": ".minecraft/config/iris.properties",
-      "sha1": "e6137e6d71eec6d382c8166cf8ce08d270f084eb",
+      "sha1": "1aa4a6323c8c7ef30e3519382798766300b1ce43",
       "size": 294,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/iris.properties"
@@ -4011,6 +3871,20 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/lithostitched.json"
     },
     {
+      "path": ".minecraft/config/livingwind-client.toml",
+      "sha1": "a77174195824e97e8966a8be52001b07660788d5",
+      "size": 27505,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/livingwind-client.toml"
+    },
+    {
+      "path": ".minecraft/config/livingwind-common.toml",
+      "sha1": "6aa21250dc571157407e1599c60ee07cc2de7fd2",
+      "size": 23751,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/livingwind-common.toml"
+    },
+    {
       "path": ".minecraft/config/lootr-client.toml",
       "sha1": "75d72207fff7559688720b7e67a577476b60b0a3",
       "size": 1275,
@@ -4054,8 +3928,8 @@
     },
     {
       "path": ".minecraft/config/mebahelrpgrquest/mebahelrpgrquest_config.json",
-      "sha1": "98c63d3d47e9758b0589cc42227f806de76db773",
-      "size": 1306,
+      "sha1": "ef9c25434e44c23f06cc69f6f7f845433b1098d4",
+      "size": 1309,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/mebahelrpgrquest/mebahelrpgrquest_config.json"
     },
@@ -4208,7 +4082,7 @@
     },
     {
       "path": ".minecraft/config/packetfixer.properties",
-      "sha1": "b85d88f03ca51fce6e811d56e2430bdec2dd67f4",
+      "sha1": "21bde458b281a6331443762859570fa296b328c7",
       "size": 479,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/packetfixer.properties"
@@ -4285,7 +4159,7 @@
     },
     {
       "path": ".minecraft/config/scalablelux.properties",
-      "sha1": "00003de9a876bd6f30eebbe1b5f7e40f41195361",
+      "sha1": "4c488523585869cc4b4db64406b428ac766feb97",
       "size": 87,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/scalablelux.properties"
@@ -4432,8 +4306,8 @@
     },
     {
       "path": ".minecraft/config/sound_physics_remastered/sound_rates.properties",
-      "sha1": "240a41f812b5c65e6bab470a049c0224211434c4",
-      "size": 109303,
+      "sha1": "9fd8326f781671fa00cab0271a97f9be6051a239",
+      "size": 109376,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/sound_physics_remastered/sound_rates.properties"
     },
@@ -4786,6 +4660,435 @@
       "size": 172,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/defaultconfigs/biolith/general.json"
+    }
+  ],
+  "optional_catalog": [
+    {
+      "key": "Better-Leaves-9.6.zip",
+      "title": "Better-Leaves-9.6",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/Better-Leaves-9.6.zip",
+        "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
+        "size": 1977146,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "End City Panorama V2.zip",
+      "title": "End City Panorama V2",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/End City Panorama V2.zip",
+        "sha1": "241de7ac748115bcc3d760246bfadc1e38b74294",
+        "size": 14514881,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/tk0q8cyJ/versions/REaAsEr1/End%20City%20Panorama%20V2.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "FA+All_Extensions-v1.10.3.zip",
+      "title": "FA+All_Extensions-v1.10.3",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/FA+All_Extensions-v1.10.3.zip",
+        "sha1": "c6394c5dac5e2194a3ba3b069174c3e2a46e0e0b",
+        "size": 554384,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/YAVTU8mK/versions/vrCmJytA/FA%2BAll_Extensions-v1.10.3.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "Faithful 64x - Release 6.zip",
+      "title": "Faithful 64x - Release 6",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/Faithful 64x - Release 6.zip",
+        "sha1": "303bf334a2d0015bde217526485ec977c8f81b7b",
+        "size": 16767880,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/r4GILswZ/versions/BauEG3pq/Faithful%2064x%20-%20Release%206.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "FreshAnimations_v1.11.3_1.20+.zip",
+      "title": "FreshAnimations_v1.11.3_1.20+",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
+        "sha1": "93b351858ff374e187f9e87dce88fbd2ea69e865",
+        "size": 743111,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "MedievalMusic_1.21.zip",
+      "title": "MedievalMusic_1.21",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/MedievalMusic_1.21.zip",
+        "sha1": "f681fa4fecdab0095b1fa54556ed70a9a3094448",
+        "size": 35258063,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/baxFehVE/versions/5SpXgeaa/MedievalMusic_1.21.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "enchant icons 1.21 v1.3.zip",
+      "title": "enchant icons 1.21 v1.3",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/enchant icons 1.21 v1.3.zip",
+        "sha1": "f6f810c40d178b636b36a24bce40e91be9afe8ce",
+        "size": 168408,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/6vhHOIKw/versions/L6NvKcZN/enchant%20icons%201.21%20v1.3.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "§f§lActually §6§l3D §fBlocks & Items!§7.zip",
+      "title": "Actually 3D Blocks & Items!",
+      "kind": "resourcepack",
+      "file": {
+        "path": ".minecraft/resourcepacks/§f§lActually §6§l3D §fBlocks & Items!§7.zip",
+        "sha1": "98b4e41b7698af9cf9ed8dab30c0fedd65fcc32a",
+        "size": 8583104,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/5048Qu03/versions/IKDr9x0v/%C2%A7f%C2%A7lActually%20%C2%A76%C2%A7l3D%20%C2%A7fBlocks%20%26%20Items%21%C2%A77.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "MakeUp-UltraFast-9.6b.zip",
+      "title": "MakeUp-UltraFast-9.6b",
+      "kind": "shaderpack",
+      "file": {
+        "path": ".minecraft/shaderpacks/MakeUp-UltraFast-9.6b.zip",
+        "sha1": "a9c8a6e6282baa102002a59a848430346ea81996",
+        "size": 406863,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "miniature-shader-2.19.zip",
+      "title": "miniature-shader-2.19",
+      "kind": "shaderpack",
+      "file": {
+        "path": ".minecraft/shaderpacks/miniature-shader-2.19.zip",
+        "sha1": "f66501ebcc5197f72ef19065eb0fa851707d7f9f",
+        "size": 43913,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/UaS8ROxa/versions/LWmZ94RG/miniature-shader-2.19.zip"
+      },
+      "deps": []
+    },
+    {
+      "key": "cameraoverhaul",
+      "title": "cameraoverhaul",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/CameraOverhaul-v2.1.2-neoforge+mc[1.21-1.21.1].jar.disabled",
+        "sha1": "bffa09a609a1c59efe976e00e8c83dd484fc7ba8",
+        "size": 139528,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/m0oRwcZx/versions/rZdpFGSR/CameraOverhaul-v2.1.2-neoforge%2Bmc%5B1.21-1.21.1%5D.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "livingwind",
+      "title": "livingwind",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/LivingWind-NeoForge-1.21.1-v1.5.1.jar.disabled",
+        "sha1": "d4411eb1743e20a9e359fd47b16600c26ddc7e3b",
+        "size": 20913676,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/gP8Rl27v/versions/CS0av63P/LivingWind-NeoForge-1.21.1-v1.5.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "snowrealmagic",
+      "title": "snowrealmagic",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/SnowRealMagic-1.21.1-NeoForge-12.2.11.jar.disabled",
+        "sha1": "f43fad548a041a3bb1b12ea80b641d26a31da6c9",
+        "size": 3916002,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/iJNje1E8/versions/fPiIkYkt/SnowRealMagic-1.21.1-NeoForge-12.2.11.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "entity_model_features",
+      "title": "entity_model_features",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/entity_model_features-3.3.17-1.21-neoforge.jar.disabled",
+        "sha1": "bbca9976182ba16331d49017c81d98465b229c41",
+        "size": 678933,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/u8G9bycc/entity_model_features-3.3.17-1.21-neoforge.jar"
+      },
+      "deps": [
+        {
+          "path": ".minecraft/mods/Decoration/entity_texture_features-7.2.11-1.21-neoforge.jar.disabled",
+          "sha1": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
+          "size": 837144,
+          "source": "modrinth",
+          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar"
+        }
+      ]
+    },
+    {
+      "key": "entity_texture_features",
+      "title": "entity_texture_features",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/entity_texture_features-7.2.11-1.21-neoforge.jar.disabled",
+        "sha1": "15d53d4f525d06661f62f1070c7b7d9d0b14b63c",
+        "size": 837144,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "footprintparticle",
+      "title": "footprintparticle",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/footprintparticle-0.7.1+1.21.1-neoforge.jar.disabled",
+        "sha1": "978cb5c943028b4011f950f2f3eb7d4481d1db42",
+        "size": 72360,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/xZQOoOaY/versions/2V0cTg06/footprintparticle-0.7.1%2B1.21.1-neoforge.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "grassiergrass",
+      "title": "grassiergrass",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/grassiergrass-neoforge-1.4.5+mc1.21.1.jar.disabled",
+        "sha1": "679fa7d59ef34fc9a28534d6d9f2b227c9033719",
+        "size": 2350729,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/3jCB9cn2/versions/hWKkBn3u/grassiergrass-neoforge-1.4.5%2Bmc1.21.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "holdmyitems",
+      "title": "holdmyitems",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/holdmyitems-6.0.1-1.21.1-neoforge.jar.disabled",
+        "sha1": "80249df9b370e414d9a7162ff13ad9c02ca8e073",
+        "size": 2474461,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/AP8rDDLS/versions/X1z6gtYp/holdmyitems-6.0.1-1.21.1-neoforge.jar"
+      },
+      "deps": [
+        {
+          "path": ".minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled",
+          "sha1": "e1de9877e7b10629175168cd4e530577c860f16e",
+          "size": 2915,
+          "source": "github",
+          "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled"
+        }
+      ]
+    },
+    {
+      "key": "notenoughanimations",
+      "title": "notenoughanimations",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar.disabled",
+        "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+        "size": 1870785,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "rustling_leaves",
+      "title": "rustling_leaves",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/rustling_leaves-neoforge-1.21.1-2.9.3.jar.disabled",
+        "sha1": "771305d3132edd16092be24ef004a3645ae1484b",
+        "size": 709225,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/Iawrz1d2/versions/na1uZwnr/rustling_leaves-neoforge-1.21.1-2.9.3.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "skinlayers3d",
+      "title": "skinlayers3d",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar.disabled",
+        "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+        "size": 1905793,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "sound-physics-remastered",
+      "title": "sound-physics-remastered",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Decoration/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar.disabled",
+        "sha1": "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+        "size": 207659,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "fallingtree",
+      "title": "fallingtree",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Game-Mechanics/FallingTree-1.21.1-1.21.1.11.jar.disabled",
+        "sha1": "7e1b3ee0ba89b556d5a468797bb1b5f4e2b8ccb7",
+        "size": 496356,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/wxGXaJMA/FallingTree-1.21.1-1.21.1.11.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "simple-vein-miner",
+      "title": "simple-vein-miner",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Game-Mechanics/Simple-Vein-Miner-1.2-NeoForge-1.21.1.jar.disabled",
+        "sha1": "49ad92b2969478f459b8d06487a8645852cf2f93",
+        "size": 45698,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/PFx6KeS7/versions/PrOVZx3c/Simple%20Vein%20Miner%201.2%20-%20NeoForge%201.21.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "blur-neoforge",
+      "title": "blur-neoforge",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/blur-neoforge-6.3.1+1.21.1.jar.disabled",
+        "sha1": "5e70c05c8233e72a0a5647c72355b46b11711029",
+        "size": 211164,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/xONakKZi/blur-neoforge-6.3.1%2B1.21.1.jar"
+      },
+      "deps": [
+        {
+          "path": ".minecraft/mods/Library/midnightlib-neoforge-1.10.1+1.21.1.jar",
+          "sha1": "eb26850cc237b58cc7ff8802673f5058b2f1c5f1",
+          "size": 65542,
+          "source": "modrinth",
+          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/BnYxyl21/midnightlib-neoforge-1.10.1%2B1.21.1.jar"
+        }
+      ]
+    },
+    {
+      "key": "chatanimation",
+      "title": "chatanimation",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/chatanimation-neoforge-1.3.6+mc1.21.jar.disabled",
+        "sha1": "299f68e16b49600c739b9571defb186634a51e9b",
+        "size": 1060695,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/Cd7yymPi/chatanimation-neoforge-1.3.6%2Bmc1.21.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "hmi-mowzie-fix",
+      "title": "hmi-mowzie-fix",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled",
+        "sha1": "e1de9877e7b10629175168cd4e530577c860f16e",
+        "size": 2915,
+        "source": "github",
+        "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/mods/Utility/hmi-mowzie-fix-1.0.0.jar.disabled"
+      },
+      "deps": []
+    },
+    {
+      "key": "immersivehotbar",
+      "title": "immersivehotbar",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar.disabled",
+        "sha1": "66b0785ac9c4dd4d1740229b13cf7035a54be88c",
+        "size": 190601,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/hsPB5xMD/versions/aUGL2knt/immersivehotbar-1.3.0-neoforge-1.21-1.21.1.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "smooth_hover",
+      "title": "smooth_hover",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/smooth_hover-neoforge-1.0.jar.disabled",
+        "sha1": "5da1ad3c92b8ebf3e7092133619327b5a762cd07",
+        "size": 72199,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/yQPKBg26/versions/jEeBcK87/smooth_hover-neoforge-1.0.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "smoothgui",
+      "title": "smoothgui",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/smoothgui-neoforge-2.1.1+mc1.21.jar.disabled",
+        "sha1": "9e9cce033e04b843f3a9e730efce74dd03def0ae",
+        "size": 723111,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/j6yrZogB/versions/9ZU08Cfw/smoothgui-neoforge-2.1.1%2Bmc1.21.jar"
+      },
+      "deps": []
+    },
+    {
+      "key": "smoothswapping",
+      "title": "smoothswapping",
+      "kind": "mod",
+      "file": {
+        "path": ".minecraft/mods/Utility/smoothswapping-0.9.3.2-1.21.1-neoforge.jar.disabled",
+        "sha1": "00338f16b360d6b24b53fc8f92b76256729aee75",
+        "size": 62900,
+        "source": "modrinth",
+        "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar"
+      },
+      "deps": []
     }
   ]
 }

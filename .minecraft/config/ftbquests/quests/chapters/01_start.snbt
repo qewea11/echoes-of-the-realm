@@ -7,7 +7,6 @@
 		id: "minecraft:campfire"
 	}
 	id: "42FE749F675E1667"
-	images: [ ]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -54,19 +53,18 @@
 				{
 					count: 8
 					id: "5AE375C414991209"
-					item: {
-						count: 1
-						id: "minecraft:oak_log"
-					}
+					item: { count: 1, id: "minecraft:oak_log" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
-			tasks: [{
-				id: "429D237482C7485E"
-				item: { count: 1, id: "minecraft:crafting_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "429D237482C7485E"
+					item: { count: 1, id: "minecraft:crafting_table" }
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: -2.0d
 		}
@@ -82,19 +80,18 @@
 				{
 					count: 4
 					id: "392F302AE9E6D4DC"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
+					item: { count: 1, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
-			tasks: [{
-				id: "2227338BC02611EE"
-				item: { count: 1, id: "minecraft:anvil" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2227338BC02611EE"
+					item: { count: 1, id: "minecraft:anvil" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: -2.0d
 		}
@@ -110,19 +107,18 @@
 				{
 					count: 16
 					id: "4F23D924CF4ED4AB"
-					item: {
-						count: 1
-						id: "minecraft:lapis_lazuli"
-					}
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
-			tasks: [{
-				id: "1085F4F370EE93A4"
-				item: { count: 1, id: "minecraft:enchanting_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1085F4F370EE93A4"
+					item: { count: 1, id: "minecraft:enchanting_table" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: -2.0d
 		}
@@ -138,19 +134,18 @@
 				{
 					count: 4
 					id: "11E9E4D365DC4D93"
-					item: {
-						count: 1
-						id: "minecraft:cooked_beef"
-					}
+					item: { count: 1, id: "minecraft:cooked_beef" }
 					type: "item"
 				}
 			]
 			shape: "heart"
-			tasks: [{
-				id: "1FBFD8507F342976"
-				item: { count: 1, id: "comforts:sleeping_bag_red" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1FBFD8507F342976"
+					item: { count: 1, id: "comforts:sleeping_bag_red" }
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: 2.0d
 		}
@@ -197,20 +192,19 @@
 				}
 				{
 					id: "2139BDF72DD7DD07"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:upgrade_base"
-					}
+					item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
 			size: 1.2d
-			tasks: [{
-				id: "7504633CE41BBDA0"
-				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7504633CE41BBDA0"
+					item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: 0.0d
 		}
@@ -226,19 +220,18 @@
 				{
 					count: 4
 					id: "4A95F9339B62ECD6"
-					item: {
-						count: 1
-						id: "minecraft:leather"
-					}
+					item: { count: 1, id: "minecraft:leather" }
 					type: "item"
 				}
 			]
 			shape: "square"
-			tasks: [{
-				id: "2ED2616469C5FA6E"
-				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2ED2616469C5FA6E"
+					item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 0.0d
 		}
@@ -254,19 +247,18 @@
 				{
 					count: 2
 					id: "3AEEF3822F1FA25F"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:upgrade_base"
-					}
+					item: { count: 1, id: "sophisticatedbackpacks:upgrade_base" }
 					type: "item"
 				}
 			]
 			shape: "square"
-			tasks: [{
-				id: "252B8C21E152157F"
-				item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "252B8C21E152157F"
+					item: { count: 1, id: "sophisticatedbackpacks:gold_backpack" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 0.0d
 		}
@@ -287,11 +279,13 @@
 			]
 			shape: "diamond"
 			size: 1.2d
-			tasks: [{
-				id: "798F5B58B50D5FDF"
-				item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "798F5B58B50D5FDF"
+					item: { count: 1, id: "sophisticatedbackpacks:diamond_backpack" }
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 0.0d
 		}
@@ -338,10 +332,7 @@
 				{
 					count: 4
 					id: "4410EBD9F6F93420"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
+					item: { count: 1, id: "minecraft:iron_ingot" }
 					type: "item"
 				}
 			]
@@ -377,11 +368,13 @@
 				}
 			]
 			shape: "square"
-			tasks: [{
-				id: "402AAD77D4E122DC"
-				item: { count: 1, id: "sophisticatedstorage:controller" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "402AAD77D4E122DC"
+					item: { count: 1, id: "sophisticatedstorage:controller" }
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: -2.0d
 		}
@@ -397,19 +390,18 @@
 				{
 					count: 4
 					id: "1C6A2FC1FF1ED79A"
-					item: {
-						count: 1
-						id: "minecraft:gold_ingot"
-					}
+					item: { count: 1, id: "minecraft:gold_ingot" }
 					type: "item"
 				}
 			]
 			shape: "circle"
-			tasks: [{
-				id: "54C6ECDE7CB1EABE"
-				item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "54C6ECDE7CB1EABE"
+					item: { count: 1, id: "sophisticatedstorage:stack_upgrade_tier_1" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: -2.0d
 		}
@@ -425,20 +417,19 @@
 				{
 					count: 3
 					id: "30B8B932141785C2"
-					item: {
-						count: 1
-						id: "waystones:warp_scroll"
-					}
+					item: { count: 1, id: "waystones:warp_scroll" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
 			size: 1.2d
-			tasks: [{
-				id: "402BDD53BDE1A22B"
-				item: { count: 1, id: "waystones:waystone" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "402BDD53BDE1A22B"
+					item: { count: 1, id: "waystones:waystone" }
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: 0.0d
 		}
@@ -459,11 +450,13 @@
 			]
 			shape: "diamond"
 			size: 1.2d
-			tasks: [{
-				id: "4F7BD4671F0690AE"
-				item: { count: 1, id: "waystones:warp_stone" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4F7BD4671F0690AE"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 0.0d
 		}
@@ -479,10 +472,7 @@
 				{
 					count: 4
 					id: "2BDE7BF33711E2C2"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
+					item: { count: 1, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
@@ -504,28 +494,28 @@
 		}
 		{
 			dependencies: ["385F5A6298302348"]
-			icon: {
-				id: "minecraft:bone"
-			}
+			icon: { id: "minecraft:bone" }
 			id: "6A2C08C50BC2DA69"
-			rewards: [{
-				id: "6BBE10282405D5DC"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "6BBE10282405D5DC"
+					type: "xp"
+					xp: 50
+				}
+			]
 			shape: "circle"
-			tasks: [{
-				id: "113456AB1DD5FDC2"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "113456AB1DD5FDC2"
+					type: "checkmark"
+				}
+			]
 			x: 2.0d
 			y: 2.0d
 		}
 		{
 			dependencies: ["6A2C08C50BC2DA69"]
-			icon: {
-				id: "minecraft:shield"
-			}
+			icon: { id: "minecraft:shield" }
 			id: "282560F9E4C32325"
 			rewards: [
 				{
@@ -536,26 +526,23 @@
 				{
 					count: 3
 					id: "3F016471178815AC"
-					item: {
-						count: 1
-						id: "minecraft:emerald"
-					}
+					item: { count: 1, id: "minecraft:emerald" }
 					type: "item"
 				}
 			]
 			shape: "rsquare"
-			tasks: [{
-				id: "4E99DE6CABE694BB"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "4E99DE6CABE694BB"
+					type: "checkmark"
+				}
+			]
 			x: 2.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["147E14E7888E2D4F"]
-			icon: {
-				id: "endermanoverhaul:corrupted_pearl"
-			}
+			icon: { id: "endermanoverhaul:corrupted_pearl" }
 			id: "3C9DB054C1E92D67"
 			rewards: [
 				{
@@ -571,10 +558,12 @@
 			]
 			shape: "octagon"
 			size: 1.2d
-			tasks: [{
-				id: "44359B3973615A44"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "44359B3973615A44"
+					type: "checkmark"
+				}
+			]
 			x: 4.0d
 			y: 4.0d
 		}

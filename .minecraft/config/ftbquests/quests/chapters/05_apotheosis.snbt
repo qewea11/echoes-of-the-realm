@@ -7,14 +7,11 @@
 		id: "apotheosis:reforging_table"
 	}
 	id: "355622652631CB20"
-	images: [ ]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			icon: {
-				id: "apotheosis:gem_dust"
-			}
+			icon: { id: "apotheosis:gem_dust" }
 			id: "13601F7D67FCED16"
 			rewards: [
 				{
@@ -25,46 +22,45 @@
 				{
 					count: 4
 					id: "193765177DF294DE"
-					item: {
-						count: 1
-						id: "apotheosis:gem_dust"
-					}
+					item: { count: 1, id: "apotheosis:gem_dust" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				id: "7DAA82FA0F4B406C"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "7DAA82FA0F4B406C"
+					type: "checkmark"
+				}
+			]
 			x: -6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["13601F7D67FCED16"]
-			icon: {
-				id: "artifacts:cloud_in_a_bottle"
-			}
+			icon: { id: "artifacts:cloud_in_a_bottle" }
 			id: "168691FC71593F9B"
-			rewards: [{
-				id: "1D46CCB1F1FA2735"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "1D46CCB1F1FA2735"
+					type: "xp"
+					xp: 50
+				}
+			]
 			shape: "circle"
-			tasks: [{
-				id: "5227736D5F4C9B3D"
-				type: "checkmark"
-			}]
+			tasks: [
+				{
+					id: "5227736D5F4C9B3D"
+					type: "checkmark"
+				}
+			]
 			x: -4.0d
 			y: -3.0d
 		}
 		{
 			dependencies: ["168691FC71593F9B"]
-			icon: {
-				id: "artifacts:crystal_heart"
-			}
+			icon: { id: "artifacts:crystal_heart" }
 			id: "3D90456D6CC0F96E"
 			rewards: [
 				{
@@ -80,12 +76,14 @@
 			]
 			shape: "octagon"
 			size: 1.25d
-			tasks: [{
-				entity: "artifacts:mimic"
-				id: "5F4EAD2681C89092"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [
+				{
+					entity: "artifacts:mimic"
+					id: "5F4EAD2681C89092"
+					type: "kill"
+					value: 1L
+				}
+			]
 			x: -2.0d
 			y: -3.0d
 		}
@@ -101,20 +99,19 @@
 				{
 					count: 2
 					id: "6E7D9D758D82A030"
-					item: {
-						count: 1
-						id: "apothic_enchanting:scrap_tome"
-					}
+					item: { count: 1, id: "apothic_enchanting:scrap_tome" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				count: 8L
-				id: "288FAFA286CA4636"
-				item: { count: 1, id: "minecraft:bookshelf" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 8L
+					id: "288FAFA286CA4636"
+					item: { count: 1, id: "minecraft:bookshelf" }
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: -1.0d
 		}
@@ -130,19 +127,18 @@
 				{
 					count: 2
 					id: "16A23EA66B7D789E"
-					item: {
-						count: 1
-						id: "apothic_enchanting:scrap_tome"
-					}
+					item: { count: 1, id: "apothic_enchanting:scrap_tome" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "6510F25A51AE31E1"
-				item: { count: 1, id: "apothic_enchanting:hellshelf" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6510F25A51AE31E1"
+					item: { count: 1, id: "apothic_enchanting:hellshelf" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: -1.0d
 		}
@@ -157,19 +153,18 @@
 				}
 				{
 					id: "7B378115DF19F213"
-					item: {
-						count: 1
-						id: "apothic_enchanting:extraction_tome"
-					}
+					item: { count: 1, id: "apothic_enchanting:extraction_tome" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "47EE933FDA1823BF"
-				item: { count: 1, id: "apothic_enchanting:seashelf" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "47EE933FDA1823BF"
+					item: { count: 1, id: "apothic_enchanting:seashelf" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: -1.0d
 		}
@@ -189,11 +184,13 @@
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "29255F0A724BC876"
-				item: { count: 1, id: "apothic_enchanting:endshelf" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "29255F0A724BC876"
+					item: { count: 1, id: "apothic_enchanting:endshelf" }
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: -1.0d
 		}
@@ -214,11 +211,13 @@
 			]
 			shape: "diamond"
 			size: 1.25d
-			tasks: [{
-				id: "4EC76E513C6F4329"
-				item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4EC76E513C6F4329"
+					item: { count: 1, id: "apothic_enchanting:draconic_endshelf" }
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: -1.0d
 		}
@@ -234,20 +233,19 @@
 				{
 					count: 32
 					id: "77830FBA11A7E426"
-					item: {
-						count: 1
-						id: "minecraft:lapis_lazuli"
-					}
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
 			size: 1.25d
-			tasks: [{
-				id: "78842B0BE1464DFB"
-				item: { count: 1, id: "apothic_enchanting:library" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "78842B0BE1464DFB"
+					item: { count: 1, id: "apothic_enchanting:library" }
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: -3.0d
 		}
@@ -263,19 +261,18 @@
 				{
 					count: 4
 					id: "169357C66443C6F0"
-					item: {
-						count: 1
-						id: "apotheosis:gem_dust"
-					}
+					item: { count: 1, id: "apotheosis:gem_dust" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "4B66A485F71E2101"
-				item: { count: 1, id: "apotheosis:salvaging_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4B66A485F71E2101"
+					item: { count: 1, id: "apotheosis:salvaging_table" }
+					type: "item"
+				}
+			]
 			x: -4.0d
 			y: 1.5d
 		}
@@ -291,20 +288,19 @@
 				{
 					count: 4
 					id: "127AD1926EB5CA69"
-					item: {
-						count: 1
-						id: "apotheosis:gem_dust"
-					}
+					item: { count: 1, id: "apotheosis:gem_dust" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				count: 4L
-				id: "357B15BCF78026DE"
-				item: { count: 1, id: "apotheosis:gem_dust" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 4L
+					id: "357B15BCF78026DE"
+					item: { count: 1, id: "apotheosis:gem_dust" }
+					type: "item"
+				}
+			]
 			x: -2.0d
 			y: 1.5d
 		}
@@ -324,11 +320,13 @@
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "59D60FF0CC983FE8"
-				item: { count: 1, id: "apotheosis:gem_cutting_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "59D60FF0CC983FE8"
+					item: { count: 1, id: "apotheosis:gem_cutting_table" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 1.5d
 		}
@@ -343,19 +341,18 @@
 				}
 				{
 					id: "60D6405BCD6F066E"
-					item: {
-						count: 1
-						id: "apotheosis:sigil_of_socketing"
-					}
+					item: { count: 1, id: "apotheosis:sigil_of_socketing" }
 					type: "item"
 				}
 			]
 			shape: "circle"
-			tasks: [{
-				id: "2C6BC71B84B85E89"
-				item: { count: 1, id: "apotheosis:sigil_of_socketing" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "2C6BC71B84B85E89"
+					item: { count: 1, id: "apotheosis:sigil_of_socketing" }
+					type: "item"
+				}
+			]
 			x: 0.0d
 			y: 3.5d
 		}
@@ -371,19 +368,18 @@
 				{
 					count: 6
 					id: "7E4851DE9E3E40B8"
-					item: {
-						count: 1
-						id: "apotheosis:gem_dust"
-					}
+					item: { count: 1, id: "apotheosis:gem_dust" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "596A34DF9C5CCC97"
-				item: { count: 1, id: "apotheosis:simple_reforging_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "596A34DF9C5CCC97"
+					item: { count: 1, id: "apotheosis:simple_reforging_table" }
+					type: "item"
+				}
+			]
 			x: 2.0d
 			y: 1.5d
 		}
@@ -404,11 +400,13 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [{
-				id: "580BE13088E44C94"
-				item: { count: 1, id: "apotheosis:reforging_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "580BE13088E44C94"
+					item: { count: 1, id: "apotheosis:reforging_table" }
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: 1.5d
 		}
@@ -423,19 +421,18 @@
 				}
 				{
 					id: "2E55E86F66BEC12B"
-					item: {
-						count: 1
-						id: "apotheosis:sigil_of_enhancement"
-					}
+					item: { count: 1, id: "apotheosis:sigil_of_enhancement" }
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [{
-				id: "1662FA15F755089B"
-				item: { count: 1, id: "apotheosis:augmenting_table" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1662FA15F755089B"
+					item: { count: 1, id: "apotheosis:augmenting_table" }
+					type: "item"
+				}
+			]
 			x: 4.0d
 			y: 3.5d
 		}
@@ -459,12 +456,14 @@
 			]
 			shape: "rsquare"
 			size: 1.25d
-			tasks: [{
-				count: 2L
-				id: "58AF5B8222F6E1F1"
-				item: { count: 1, id: "minecraft:netherite_ingot" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					count: 2L
+					id: "58AF5B8222F6E1F1"
+					item: { count: 1, id: "minecraft:netherite_ingot" }
+					type: "item"
+				}
+			]
 			x: 6.0d
 			y: 0.25d
 		}
