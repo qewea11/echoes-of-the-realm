@@ -1,0 +1,4 @@
+- **Батя v2.2.0:** фикс ложных срабатываний на горы и дома, 6 отдельных биндов способностей в настройках управления, новый баланс КД (Лазер 3м, Дым 5м, Замедление 5м, Гром 12 HP, Воля Бати 5м + Прыгучесть/Огнестойкость/Подводное дыхание), спасение 35% / 1.5ч.
+- **Новые моды:** `Mebahel's RPG`, `Aquamirae`, `Ksyxis`, `Overflowing Bars`, `AstikorCarts Redux`, `Draggable Lists`, `Cake Chomps`, `Legendary Tooltips`, `RRLS`, `Structure Layout Optimizer`, `Improved Village Placement`.
+- **Квесты (160):** добавлен босс-квест Капитан Корнелия (`+2` Монеты Власти), памятки по `Mebahel's RPG` и `AstikorCarts Redux`.
+- **Исправления:** удалён конфликтующий `removeanvilnevertooexpensive`, восстановлен `inventoryprofiles.json`, Xaero не сдвигается эффектами, `Mouse4`/`Mouse5` приведены к стандарту.
