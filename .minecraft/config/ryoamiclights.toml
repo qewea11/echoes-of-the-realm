@@ -121,6 +121,7 @@
 				beach_creeper = true
 				savannah_creeper = true
 				hills_creeper = true
+				spruce_creeper = true
 				birch_creeper = true
 
 			[light_sources.settings.entities.lootr]
@@ -177,14 +178,15 @@
 				lionfish = true
 				koboleton = true
 				deepling = true
+				elite_draugr = true
+				deepling_angler = true
+				amethyst_crab = true
+				the_watcher = true
 				royal_draugr = true
 				aptrgangr = true
 				draugr = true
 				deepling_brute = true
 				the_harbinger = true
-				elite_draugr = true
-				deepling_angler = true
-				the_watcher = true
 				the_prowler = true
 
 			[light_sources.settings.entities.supplementaries]

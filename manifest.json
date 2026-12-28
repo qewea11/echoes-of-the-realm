@@ -1,12 +1,13 @@
 {
   "schema": 2,
   "pack_name": "ECHOES OF THE REALM",
-  "version": "v1.3.2",
+  "version": "v1.3.3",
+  "notes": "- **Батя v2.2.0:** фикс ложных срабатываний на горы и дома, 6 отдельных биндов способностей в настройках управления, новый баланс КД (Лазер 3м, Дым 5м, Замедление 5м, Гром 12 HP, Воля Бати 5м + Прыгучесть/Огнестойкость/Подводное дыхание), спасение 35% / 1.5ч.\n- **Новые моды:** `Mebahel's RPG`, `Aquamirae`, `Ksyxis`, `Overflowing Bars`, `AstikorCarts Redux`, `Draggable Lists`, `Cake Chomps`, `Legendary Tooltips`, `RRLS`, `Structure Layout Optimizer`, `Improved Village Placement`.\n- **Квесты (160):** добавлен босс-квест Капитан Корнелия (`+2` Монеты Власти), памятки по `Mebahel's RPG` и `AstikorCarts Redux`.\n- **Исправления:** удалён конфликтующий `removeanvilnevertooexpensive`, восстановлен `inventoryprofiles.json`, Xaero не сдвигается эффектами, `Mouse4`/`Mouse5` приведены к стандарту.",
   "mc_version": "1.21.1",
   "neoforge_version": "21.1.268",
   "repo": "qewea11/echoes-of-the-realm",
   "branch": "main",
-  "generated_at": "2026-12-27T15:29:25+00:00",
+  "generated_at": "2026-12-28T16:12:04+00:00",
   "managed_roots": [
     ".minecraft/mods",
     ".minecraft/resourcepacks",
@@ -15,7 +16,7 @@
   "stats": {
     "base_files": 679,
     "optional_items": 31,
-    "github_files": 494,
+    "github_files": 495,
     "modrinth_base_mb": 502.3,
     "github_mb": 13.18
   },
@@ -1366,28 +1367,28 @@
     },
     {
       "path": ".minecraft/shaderpacks/Mellow v3.5.1.zip.txt",
-      "sha1": "b1686686f0d146b8b4bc4bdfd5b6d97ae8dbd0a8",
+      "sha1": "7cf578dbd16daf04e061057e18d40c31c5e41113",
       "size": 116,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/shaderpacks/Mellow%20v3.5.1.zip.txt"
     },
     {
       "path": "instance.cfg",
-      "sha1": "289950732ed5f6edf93d8afc7b8ad125db096dbb",
+      "sha1": "24dc2c9c4ed97b28e35dcb92e7855cf046707036",
       "size": 3269,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/instance.cfg"
     },
     {
       "path": "mmc-pack.json",
-      "sha1": "fac221511323c15267a69333285673726c595055",
-      "size": 1603,
+      "sha1": "ecd776eb9768753ea78b1ebf30d6e83606d14077",
+      "size": 1567,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/mmc-pack.json"
     },
     {
       "path": ".minecraft/options.txt",
-      "sha1": "8ee73251dac48cbab46fc50bb4c271e051051750",
+      "sha1": "5c9b9d69cba067c6aae5ef4d75d30d677287b5e1",
       "size": 16185,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/options.txt"
@@ -3724,6 +3725,13 @@
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/inventoryprofilesnext/integrationHints/exampleIntegrationHints.json"
     },
     {
+      "path": ".minecraft/config/inventoryprofilesnext/inventoryprofiles.json",
+      "sha1": "196128c8946abf266ea12e7bab10b8ba5d0eae78",
+      "size": 898,
+      "source": "github",
+      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/inventoryprofilesnext/inventoryprofiles.json"
+    },
+    {
       "path": ".minecraft/config/iris-excluded.json",
       "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba",
       "size": 31,
@@ -3732,7 +3740,7 @@
     },
     {
       "path": ".minecraft/config/iris.properties",
-      "sha1": "a150017f67080710eb89ab3a3d4c80b427281f5d",
+      "sha1": "2bf7077b1cf89cf22b5cfc8986cea1f00e7cce40",
       "size": 294,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/iris.properties"
@@ -4173,7 +4181,7 @@
     },
     {
       "path": ".minecraft/config/packetfixer.properties",
-      "sha1": "51f46e394540ade2d1c76764054f0097f90af296",
+      "sha1": "682c5d68422d67bfb1498651c1b095729f5feec8",
       "size": 479,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/packetfixer.properties"
@@ -4250,14 +4258,14 @@
     },
     {
       "path": ".minecraft/config/ryoamiclights.toml",
-      "sha1": "84deaf589dc8ad97b6c83128afd9eccd4762f2ef",
-      "size": 4568,
+      "sha1": "8ee96c979b60998f639e9a67e34cde84f83b199c",
+      "size": 4619,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/ryoamiclights.toml"
     },
     {
       "path": ".minecraft/config/scalablelux.properties",
-      "sha1": "b26e4efcafc95d2058dd6114033ffebd79718ce4",
+      "sha1": "6d57baec7b2c18bcd0efe110a8f02bd7c79d1c40",
       "size": 87,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/scalablelux.properties"
@@ -4765,13 +4773,6 @@
       "size": 172,
       "source": "github",
       "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/defaultconfigs/biolith/general.json"
-    },
-    {
-      "path": ".minecraft/config/inventoryprofilesnext/inventoryprofiles.json",
-      "sha1": "196128c8946abf266ea12e7bab10b8ba5d0eae78",
-      "size": 898,
-      "source": "github",
-      "url": "https://raw.githubusercontent.com/qewea11/echoes-of-the-realm/main/.minecraft/config/inventoryprofilesnext/inventoryprofiles.json"
     }
   ],
   "optional_catalog": [
@@ -5202,6 +5203,5 @@
       },
       "deps": []
     }
-  ],
-  "notes": "- **Батя v2.2.0:** фикс ложных срабатываний на горы и дома, 6 отдельных биндов способностей в настройках управления, новый баланс КД (Лазер 3м, Дым 5м, Замедление 5м, Гром 12 HP, Воля Бати 5м + Прыгучесть/Огнестойкость/Подводное дыхание), спасение 35% / 1.5ч.\n- **Новые моды:** `Mebahel's RPG`, `Aquamirae`, `Ksyxis`, `Overflowing Bars`, `AstikorCarts Redux`, `Draggable Lists`, `Cake Chomps`, `Legendary Tooltips`, `RRLS`, `Structure Layout Optimizer`, `Improved Village Placement`.\n- **Квесты (160):** добавлен босс-квест Капитан Корнелия (`+2` Монеты Власти), памятки по `Mebahel's RPG` и `AstikorCarts Redux`.\n- **Исправления:** удалён конфликтующий `removeanvilnevertooexpensive`, восстановлен `inventoryprofiles.json`, Xaero не сдвигается эффектами, `Mouse4`/`Mouse5` приведены к стандарту."
+  ]
 }
